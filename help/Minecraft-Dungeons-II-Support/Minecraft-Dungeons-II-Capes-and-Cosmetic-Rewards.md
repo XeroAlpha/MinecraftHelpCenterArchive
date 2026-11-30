@@ -1,7 +1,7 @@
 ---
 title: Minecraft Dungeons II Capes and Cosmetic Rewards
 date: 2026-09-08T16:23:45Z
-updated: 2026-10-01T16:18:44Z
+updated: 2026-11-30T22:27:04Z
 categories: Minecraft Dungeons II Support
 tags:
   - section_27983516571789
@@ -141,40 +141,40 @@ Additional capes may be offered through events, partnerships, creator activities
 <table dir="ltr">
 <tbody>
 <tr>
-<td>Cape</td>
-<td>How to Get It</td>
-<td>Available in Dungeons II</td>
-<td>Available in Minecraft</td>
+<td style="background-color: #b5ffbd; border-style: ridge; border-width: 3px"><strong>Cape</strong></td>
+<td style="background-color: #b5ffbd; border-style: ridge; border-width: 3px"><strong>How to Get It</strong></td>
+<td style="background-color: #b5ffbd; border-style: ridge; border-width: 3px"><strong>Available in Dungeons II</strong></td>
+<td style="background-color: #b5ffbd; border-style: ridge; border-width: 3px"><strong>Available in Minecraft</strong></td>
 </tr>
 <tr>
-<td>Hero Cape</td>
-<td>Play Dungeons and Dungeons II on the same Microsoft account</td>
-<td>Yes</td>
-<td>Yes</td>
+<td style="border-style: ridge; border-width: 3px">Hero Cape</td>
+<td style="border-style: ridge; border-width: 3px">Play Dungeons and Dungeons II on the same Microsoft account</td>
+<td style="border-style: ridge; border-width: 3px">Yes</td>
+<td style="border-style: ridge; border-width: 3px">Yes</td>
 </tr>
 <tr>
-<td>Twisted Cape</td>
-<td>Pre-order Dungeons II</td>
-<td>Yes</td>
-<td>Yes</td>
+<td style="border-style: ridge; border-width: 3px">Twisted Cape</td>
+<td style="border-style: ridge; border-width: 3px">Pre-order Dungeons II</td>
+<td style="border-style: ridge; border-width: 3px">Yes</td>
+<td style="border-style: ridge; border-width: 3px">Yes</td>
 </tr>
 <tr>
-<td>Soul Cape</td>
-<td>Purchase Deluxe Edition</td>
-<td>Yes</td>
-<td>No</td>
+<td style="border-style: ridge; border-width: 3px">Soul Cape</td>
+<td style="border-style: ridge; border-width: 3px">Purchase Deluxe Edition</td>
+<td style="border-style: ridge; border-width: 3px">Yes</td>
+<td style="border-style: ridge; border-width: 3px">No</td>
 </tr>
 <tr>
-<td>Corrupted Creeper Cape</td>
-<td>Selected promotions and events</td>
-<td>Yes</td>
-<td>Varied by promotion</td>
+<td style="border-style: ridge; border-width: 3px">Corrupted Creeper Cape</td>
+<td style="border-style: ridge; border-width: 3px">Selected promotions and events</td>
+<td style="border-style: ridge; border-width: 3px">Yes</td>
+<td style="border-style: ridge; border-width: 3px">Varied by promotion</td>
 </tr>
 <tr>
-<td>Future Promotional Capes</td>
-<td>Future promotional activities</td>
-<td>Varies</td>
-<td> Varies</td>
+<td style="border-style: ridge; border-width: 3px">Future Promotional Capes</td>
+<td style="border-style: ridge; border-width: 3px">Future promotional activities</td>
+<td style="border-style: ridge; border-width: 3px">Varies</td>
+<td style="border-style: ridge; border-width: 3px"> Varies</td>
 </tr>
 </tbody>
 </table>
