@@ -1,7 +1,7 @@
 ---
 title: Minecraft Dungeons II Capes and Cosmetic Rewards
 date: 2026-09-08T16:23:45Z
-updated: 2026-11-30T22:27:04Z
+updated: 2026-12-01T16:46:21Z
 categories: Minecraft Dungeons II Support
 tags:
   - section_27983516571789
@@ -21,11 +21,15 @@ hash:
   h_01M3M90ZJA73APRNBCXNEH8GWY: eligibility-2
   h_01M3M90ZJA2QBXM9X8WVS847J1: grant-timing-1
   h_01M3M90ZJARD29SDQV184DH3NF: availability-in-minecraft-2
+  h_01M8S3FKTX5VT4F3K315Q2NG6K: snow-golem-cape-dlc-1---the-humblers-awaken
+  h_01M8S3G9VF7EQX99RGFRPXZ3MT: eligibility-3
+  h_01M8S3GMWGK279R738HJ8DCYFF: grant-timing-2
+  h_01M8S3GRYYTSW735QT78MZTMRJ: availability-in-minecraft-3
   h_01M3M90ZJB675GYNTKV7YJ5837: promotional-capes
   h_01M3M90ZJBSC6S91K7RGBQ0Z9Y: corrupted-creeper-cape
-  h_01M3M90ZJB8VEXSXZVQCP6SY51: eligibility-3
-  h_01M3M90ZJCB08V80DWBFYNCSXC: grant-timing-2
-  h_01M3M90ZJD3EC1XN7BVV3Q1J7H: availability-in-minecraft-3
+  h_01M3M90ZJB8VEXSXZVQCP6SY51: eligibility-4
+  h_01M3M90ZJCB08V80DWBFYNCSXC: grant-timing-3
+  h_01M3M90ZJD3EC1XN7BVV3Q1J7H: availability-in-minecraft-4
   h_01M3M90ZJEGX81WPHAG6C63TMQ: future-promotional-capes
   h_01M3M90ZJENPBMTCXG2S2EC4W3: cape-eligibility-summary
   h_01M3M90ZJN2EZ16CHEDGWEDG0M: troubleshooting-missing-capes
@@ -106,6 +110,24 @@ The Soul Cape is exclusive to Minecraft Dungeons II.
 
  
 
+## Snow Golem Cape (DLC 1 - The Humblers Awaken)
+
+The Snow Golem Cape is a reward to commemorate the launch of Minecraft Dungeons II's first paid DLC adventure, The Humblers Awaken, on December 1, 2026. For more information about this update, visit our page [here](https://www.minecraft.net/en-us/article/the-humblers-awaken).
+
+### Eligibility
+
+The Snow Golem Cape is exclusive to the launch of Minecraft Dungeons II's first paid DLC adventure, The Humblers Awaken, on December 1, 2026. The promotional period runs from December 1, 2026, through December 31, 2026.
+
+### Grant timing
+
+The Snow Golem Cape is granted after entering a special promotional code in Dungeons II.
+
+### Availability in Minecraft
+
+After the entitlement is granted, the Snow Golem Cape is also available in Minecraft: Java Edition and Minecraft: Bedrock Edition on the same Microsoft account. Processing may take some time.
+
+ 
+
 # Promotional Capes
 
 ## Corrupted Creeper Cape
@@ -163,6 +185,12 @@ Additional capes may be offered through events, partnerships, creator activities
 <td style="border-style: ridge; border-width: 3px">Purchase Deluxe Edition</td>
 <td style="border-style: ridge; border-width: 3px">Yes</td>
 <td style="border-style: ridge; border-width: 3px">No</td>
+</tr>
+<tr>
+<td style="border-style: ridge; border-width: 3px">Snow Golem Cape</td>
+<td style="border-style: ridge; border-width: 3px">Released with DLC1 - The Humblers Awaken</td>
+<td style="border-style: ridge; border-width: 3px">Yes</td>
+<td style="border-style: ridge; border-width: 3px">Yes</td>
 </tr>
 <tr>
 <td style="border-style: ridge; border-width: 3px">Corrupted Creeper Cape</td>
