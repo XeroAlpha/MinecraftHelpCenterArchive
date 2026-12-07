@@ -1,11 +1,12 @@
 ---
 title: Minecraft Education Change Log
 date: 2020-08-10T10:50:20Z
-updated: 2026-10-28T18:44:01Z
+updated: 2026-12-07T21:32:58Z
 categories: Product
 link: https://edusupport.minecraft.net/hc/en-us/articles/360047556451-Minecraft-Education-Change-Log
 hash:
-  01JSFB5D2ECC4MNWHBGV7WA8VP: minecraft-education-game-minor-client-update-version-2633---released-102826
+  01JSFB5D2ECC4MNWHBGV7WA8VP: minecraft-education-game-minor-client-update-version-2634---released-120126
+  h_01M996S1SZK84XMN2AEJARC641: minecraft-education-game-minor-client-update-version-2633---released-102826
   h_01M61X6XN3VN9FEJKFTMCN869B: minecraft-education-game-major-client-update-version-2632---released-8526
   h_01KZ78JT7NTXTY9NFBCXW2M07F: minecraft-education-betapreview-game-client-update-version-2630---released-7726
   h_01KZ78JT7NETCM7K6DKXHNB7BC: minecraft-education-game-minor-client-update-version-121133---released-43026
@@ -64,6 +65,10 @@ Minecraft Education periodically releases updates to our game and companion apps
 ![MCEDU_app_icon_3D_180x180.png](https://edusupport.minecraft.net/hc/article_attachments/12443930919700)
 
  
+
+## Minecraft Education Game Minor Client Update (version 26.34) - Released 12/01/26
+
+- Windows only - Bug fixes
 
 ## Minecraft Education Game Minor Client Update (version 26.33) - Released 10/28/26
 

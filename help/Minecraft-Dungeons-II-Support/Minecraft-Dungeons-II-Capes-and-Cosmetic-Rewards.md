@@ -1,7 +1,7 @@
 ---
 title: Minecraft Dungeons II Capes and Cosmetic Rewards
 date: 2026-09-08T16:23:45Z
-updated: 2026-12-01T16:46:21Z
+updated: 2026-12-07T16:47:03Z
 categories: Minecraft Dungeons II Support
 tags:
   - section_27983516571789
@@ -120,7 +120,12 @@ The Snow Golem Cape is exclusive to the launch of Minecraft Dungeons II's first 
 
 ### Grant timing
 
-The Snow Golem Cape is granted after entering a special promotional code in Dungeons II.
+The Snow Golem Cape is granted after entering a special promotional code in Dungeons II. To enter the code, follow these steps:
+
+1.  Launch Minecraft Dungeons II.
+2.  From the Main Menu, select **Settings**.
+3.  On the **General** tab, scroll down to the bottom of the screen and find **Exclusive Content**.
+4.  Enter the special code for the Snow Golem Cape in the **Enter Code** box.
 
 ### Availability in Minecraft
 
