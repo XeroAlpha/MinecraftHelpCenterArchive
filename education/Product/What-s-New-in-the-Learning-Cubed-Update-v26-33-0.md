@@ -1,7 +1,7 @@
 ---
 title: What's New in the Learning Cubed Update (v26.33.0)
 date: 2026-08-04T20:38:16Z
-updated: 2026-10-28T18:44:29Z
+updated: 2026-12-08T20:14:53Z
 categories: Product
 link: https://edusupport.minecraft.net/hc/en-us/articles/52137260012692-What-s-New-in-the-Learning-Cubed-Update-v26-33-0
 hash:
@@ -13,7 +13,7 @@ hash:
   h_01K6BVQVTMAW920YYQC75B2BJ1: bug-fixes--performance-improvements
 ---
 
-Welcome to the Minecraft Education Learning Cubed update! We’ve added cross-tenant multiplayer support for dedicated servers, making it easier to connect and collaborate across organizations. The update also brings key features from the latest Bedrock updates, including craftable nametags, new items like the Golden Dandelion, expanded baby mob variants, and spawn eggs that hatch babies. Players can explore new environments such as Sulfur Caves and Springs, experiment with new block sets like Sulfur and Cinnabar, and benefit from added accessibility features like closed captioning—alongside ongoing bug fixes and performance improvements. \
+Welcome to the Minecraft Education Learning Cubed update! We’ve added cross-tenant multiplayer support for dedicated servers, making it easier to connect and collaborate across organizations. The update also brings key features from the latest Bedrock updates, including craftable nametags, new items like the Golden Dandelion, expanded baby mob variants, and spawn eggs that hatch babies. Players can explore new environments such as Sulfur Caves and Springs, experiment with new block sets like Sulfur and Cinnabar — alongside ongoing bug fixes and performance improvements. \
  
 
 Note: The versioning for Minecraft Education has changed to a new format that starts with the year followed by the release number. 
