@@ -1,7 +1,7 @@
 ---
 title: "Minecraft: Bedrock Edition 26.70 Changelog"
 date: 2026-11-11T16:20:52Z
-updated: 2026-12-08T14:34:22Z
+updated: 2026-12-09T08:58:19Z
 categories: Release Changelogs
 link: https://feedback.minecraft.net/hc/en-us/articles/50315932701837-Minecraft-Bedrock-Edition-26-70-Changelog
 hash:
@@ -317,7 +317,6 @@ The Deep Freeze is out in Minecraft now! This glacial game drop adds a new biome
 - Breaking a Cushion or Armor Stand near a Sculk Catalyst no longer spreads Sculk ([MCPE-243530](https://bugs.mojang.com/browse/MCPE-243530))
 - Fixed the map color of Lightning Rods
 - Suspicious Sand now displays a closed caption when a player brushed it to completion ([MCPE-238923](https://bugs.mojang.com/browse/MCPE-238923))
-- Added a new decorative block to the game... somewhere
 - Fixed two inconsistent pixels in the Jukebox side texture and updated the Jukebox MERS textures to match
 - Tuff blocks now display the appropriate subtitle when mined and when broken ([MCPE-239354](https://bugs.mojang.com/browse/MCPE-239354))
 - Fixed hoppers and other containers losing their items when replaced using the /fill or /setblock commands
