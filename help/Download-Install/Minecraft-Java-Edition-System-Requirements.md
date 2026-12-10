@@ -1,7 +1,7 @@
 ---
 title: "Minecraft: Java Edition System Requirements"
 date: 2021-09-14T17:14:22Z
-updated: 2026-01-05T18:42:57Z
+updated: 2026-12-09T20:36:48Z
 categories: Download & Install
 tags:
   - section_27166490706957
@@ -10,6 +10,8 @@ hash:
   h_01KCW228N14NJH32C49EC6W87S: support-for-older-devices
   h_01KCW228N57TH797QJFVYFY8YT: resources-for-playing-minecraft-java-edition
 ---
+
+**Please Note:** The System Requirements for iOS will change starting in April 2027.
 
 To view the minimum and recommended requirements for Minecraft: Java Edition, go to the [Minecraft: Java & Bedrock Edition for PC Deluxe Edition](https://www.minecraft.net/en-us/store/minecraft-deluxe-collection-pc?tabs=%7B%22details%22%3A1%7D#accordionv1-b6c8df09da-item-7739893325) product listing and scroll to the **Java System Requirements** section.
 

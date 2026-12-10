@@ -1,7 +1,7 @@
 ---
 title: Operating System Sunset Announcements for Minecraft
 date: 2024-09-16T16:32:55Z
-updated: 2026-01-05T18:37:17Z
+updated: 2026-12-09T20:36:15Z
 categories: Download & Install
 tags:
   - section_27166490706957
@@ -10,6 +10,8 @@ hash:
   h_01KCWE3M4KHZZEKJZB7EBQTXGY: sunset-devices-as-of-march-2025
   h_01KCWE3M4PCZVRCB32XEVXX2TJ: limitations-of-minecraft-on-sunset-devices
 ---
+
+**Please Note:** The System Requirements for iOS will change starting in April 2027.
 
 Minecraft gameplay updates take advantage of the latest available operating system updates. Here are the minimum requirements to receive Minecraft updates and support as of March 2025.
 

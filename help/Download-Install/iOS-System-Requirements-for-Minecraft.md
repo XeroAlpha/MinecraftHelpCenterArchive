@@ -1,7 +1,7 @@
 ---
 title: iOS System Requirements for Minecraft
 date: 2024-03-05T20:22:52Z
-updated: 2026-01-05T18:44:03Z
+updated: 2026-12-09T20:34:54Z
 categories: Download & Install
 tags:
   - title_minecraft
@@ -17,6 +17,8 @@ hash:
   h_01KCVYYKS477F7ND4295QHNZ9Z: support-for-older-devices
   h_01KCVYYKS6EN2BMCXK50DKM0MK: resources-for-playing-minecraft-on-mobile-devices
 ---
+
+**Please Note:** The System Requirements for iOS will change starting in April 2027.
 
 To view the minimum iOS system requirements for Minecraft, go to the **Information** section of the [Minecraft App Store listing](https://apps.apple.com/us/app/minecraft/id479516143). You can view compatibility details, including OS and storage requirements.
 
