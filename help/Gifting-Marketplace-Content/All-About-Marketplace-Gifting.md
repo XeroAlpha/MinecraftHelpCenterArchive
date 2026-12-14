@@ -26,7 +26,7 @@ For help troubleshooting any error messages you may have run into, see [Troubles
 - **Limits:** 5 gifts per day and 30 per month. For more information, see [How to Send a Marketplace Gift](./How-to-Send-a-Marketplace-Gift.md)
 - **Payment:** Minecoins (PlayStation Tokens on PlayStation) or cash. For more, see [Paying for Marketplace Gifts](./Paying-for-Marketplace-Gifts.md)
 - **No Refunds:** All gift purchases are final, even if the gift is declined, except where the law requires a refund. For more, see [Paying for Marketplace Gifts](./Paying-for-Marketplace-Gifts.md)
-- For more information about what can be gifted, see [What You Can Gift in Marketplace](https://help.minecraft.net/hc/en-us/articles/50793104520205-What-You-Can-Gift-in-Marketplace)
+- For more information about what can be gifted, see [What You Can Gift in Marketplace](./What-You-Can-Gift-in-Marketplace.md)
 
 # About Gifting
 

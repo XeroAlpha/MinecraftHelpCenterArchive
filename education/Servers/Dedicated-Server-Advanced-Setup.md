@@ -80,4 +80,4 @@ However, if you prefer you can also enable it via scripting, such as by using th
 
 ### Further Editing via API
 
-Advanced users may consult our [Dedicated Server API Documentation](https://edusupport.minecraft.net/hc/en-us/articles/53703908318868) for further information on configuring a server through our API endpoints for more complex setups.
+Advanced users may consult our [Dedicated Server API Documentation](./Dedicated-Server-API-Documentation.md) for further information on configuring a server through our API endpoints for more complex setups.
