@@ -1,7 +1,7 @@
 ---
 title: What's New in the Learning Cubed Update (v26.33.0)
 date: 2026-08-04T20:38:16Z
-updated: 2026-12-08T20:14:53Z
+updated: 2026-12-14T20:52:06Z
 categories: Product
 link: https://edusupport.minecraft.net/hc/en-us/articles/52137260012692-What-s-New-in-the-Learning-Cubed-Update-v26-33-0
 hash:
@@ -38,7 +38,6 @@ This update has the Minecraft Bedrock changes from v1.21.131 to v26.30, includin
 
 ### Chaos Cubed
 
-- Closed Captioning
 - New block sets: Sulfur, Cinnabar
 - New locations: Sulfur Caves, Sulfur Springs
 - Geysers and Sulfur Spikes too 
