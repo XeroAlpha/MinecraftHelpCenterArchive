@@ -1,7 +1,7 @@
 ---
 title: "IT Admin: Create Dedicated Servers"
 date: 2026-02-17T03:13:24Z
-updated: 2026-08-10T19:24:38Z
+updated: 2026-12-15T22:15:10Z
 categories: Servers
 link: https://edusupport.minecraft.net/hc/en-us/articles/46370720373908-IT-Admin-Create-Dedicated-Servers
 hash:
@@ -23,11 +23,10 @@ Important Links: 
   - Creating Dedicated Servers
 - [Installing on Windows or Ubuntu](#installing-on-windows-or-ubuntu)
 - [Editing your server](#editing-your-server)
-- [Partner Permissions](#h_01KHMWRQWSQ5VKVK3FAVXND5ZV) (coming soon)
 
 ### Dedicated Server Admin Portal
 
-In the Dedicated Admin Portal you can: 
+In the Dedicated Admin Portal, you can: 
 
 - Register, configure, and download new servers with just a few clicks
 - View and manage all available Dedicated Servers associated with your tenant
