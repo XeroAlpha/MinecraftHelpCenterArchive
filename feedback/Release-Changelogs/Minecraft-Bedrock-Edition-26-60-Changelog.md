@@ -1,7 +1,7 @@
 ---
 title: "Minecraft: Bedrock Edition 26.60 Changelog"
 date: 2026-10-23T14:53:13Z
-updated: 2026-10-27T15:58:32Z
+updated: 2026-12-17T17:02:13Z
 categories: Release Changelogs
 link: https://feedback.minecraft.net/hc/en-us/articles/49852828563853-Minecraft-Bedrock-Edition-26-60-Changelog
 hash:
@@ -78,8 +78,6 @@ hash:
   h_01M5YVTAS3Z96CAPR39M65CXDH: ddui-1
   h_01M5YVTAS5Z3AXX23FB0VGVAYW: server-ui
   h_01M5YVTAS6CXQQE7FAHCZX4NW8: blocks-3
-  h_01M5YVTASCV5M3B6WPVDA43PK7: coordinate-system-differences
-  h_01M5YVTASCMQW3WZG4RTJ9J18J: manual-conversion
   h_01M5YVTASD13M239KTMSDVDXYB: commands-2
   h_01M5YVTASECC4QNYW5ZY7FBYHW: custom-dimensions
 ---
@@ -930,11 +928,48 @@ And as always, we're keen to get your feedback on these new features at [feedbac
   - BlockComponentNeighborChangedAfterEvent.block is a live handle to the listening block. The permutations returned by getChanges are snapshots of the changed neighbor.
   - If the block does not have minecraft:neighbor_change, changes from all neighboring directions can trigger the event.
 
-##### Coordinate System Differences
+#### Coordinate System Differences
 
-\| \| Origin/Size \| Min/Max \| \| --- \| --- \| --- \| \| Reference point \[0, 0, 0\] \| Bottom-middle on the front of the block \| Bottom-left corner on the front of the block \| \| X and Z coordinate range \| -8 to 8 \| 0 to 16 \| \| Y coordinate range \| 0 to 24 \| 0 to 24 \| \| X-axis direction \| Mirrored, follows geometry system \| Not mirrored, follows voxel shape system \|
+<figure class="wysiwyg-table wysiwyg-table-align-left" style="width: 100%;">
+<table class="wysiwyg-table-resized" style="border-collapse: collapse; margin-bottom: 0.7em;" dir="auto" data-line="784">
+<colgroup>
+<col style="width: 36%" />
+<col style="width: 29%" />
+<col style="width: 33%" />
+</colgroup>
+<thead dir="auto" data-line="784">
+<tr dir="auto" data-line="784">
+<th style="text-align: left; padding: 5px 10px;"> </th>
+<th style="text-align: left; padding: 5px 10px;">Origin/Size</th>
+<th style="text-align: left; padding: 5px 10px;">Min/Max</th>
+</tr>
+</thead>
+<tbody dir="auto" data-line="786">
+<tr dir="auto" data-line="786">
+<td style="border-color: rgba(255, 255, 255, 0.18); padding: 5px 10px">Reference point <code>[0, 0, 0]</code></td>
+<td style="border-color: rgba(255, 255, 255, 0.18); padding: 5px 10px">Bottom-middle on the front of the block</td>
+<td style="border-color: rgba(255, 255, 255, 0.18); padding: 5px 10px">Bottom-left corner on the front of the block</td>
+</tr>
+<tr dir="auto" data-line="787">
+<td style="padding: 5px 10px">X and Z coordinate range</td>
+<td style="padding: 5px 10px"><code>-8</code> to <code>8</code></td>
+<td style="padding: 5px 10px"><code>0</code> to <code>16</code></td>
+</tr>
+<tr dir="auto" data-line="788">
+<td style="padding: 5px 10px">Y coordinate range</td>
+<td style="padding: 5px 10px"><code>0</code> to <code>24</code></td>
+<td style="padding: 5px 10px"><code>0</code> to <code>24</code></td>
+</tr>
+<tr dir="auto" data-line="789">
+<td style="padding: 5px 10px">X-axis direction</td>
+<td style="padding: 5px 10px">Mirrored, follows geometry system</td>
+<td style="padding: 5px 10px">Not mirrored, follows voxel shape system</td>
+</tr>
+</tbody>
+</table>
+</figure>
 
-##### Manual Conversion
+#### Manual Conversion
 
 1.  Center origin by shifting the original X and Z values by +8.
 2.  Add size to the adjusted origin, normalize the results, and calculate the min and max points between both corners.
