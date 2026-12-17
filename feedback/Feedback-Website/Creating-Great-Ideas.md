@@ -1,7 +1,7 @@
 ---
 title: Creating Great Ideas
 date: 2018-05-31T17:27:49Z
-updated: 2023-11-21T10:24:13Z
+updated: 2026-12-17T13:11:32Z
 categories: Feedback Website
 tags:
   - feedback
@@ -30,7 +30,7 @@ link: https://feedback.minecraft.net/hc/en-us/articles/360004442111-Creating-Gre
 - **Never post exploits. File it as a bug or report it to support.**
 - NO ALL CAPS (again, that's spam).
 - Posts are not petitions (that's not how this works). Posts are discussion starters.
-- Are you sure it isn't in the game? <https://minecraft.wiki/>
+- Are you sure it isn't in the game? Check out [Minecraft Wiki](https://minecraft.wiki/) first.
 
 We want to make sure the feedback site stays a great, clear, and valuable place to post.
 
