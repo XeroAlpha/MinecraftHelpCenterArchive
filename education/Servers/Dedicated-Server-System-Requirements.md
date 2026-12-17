@@ -1,7 +1,7 @@
 ---
 title: Dedicated Server System Requirements
 date: 2026-03-05T17:30:26Z
-updated: 2026-10-09T16:45:49Z
+updated: 2026-12-16T21:47:43Z
 categories: Servers
 link: https://edusupport.minecraft.net/hc/en-us/articles/46913335157140-Dedicated-Server-System-Requirements
 hash:
@@ -37,6 +37,13 @@ Our minimum operating system and hardware requirements for Dedicated Servers are
 <tr>
 <td><strong>RAM</strong></td>
 <td>1GB or more. </td>
+</tr>
+<tr>
+<td><strong>Software</strong> <strong>Requirements</strong> <strong>(Windows</strong> <strong>Only)</strong></td>
+<td><p>The Microsoft Visual C++ Redistributable (x64) must be installed on Windows devices hosting a Dedicated Server. If it is not already installed, you can download it using the link below.</p>
+<ul>
+<li><p><a href="https://aka.ms/vc14/vc_redist.x64.exe">Download Microsoft Visual C++ Redistributable (x64)</a></p></li>
+</ul></td>
 </tr>
 </tbody>
 </table>

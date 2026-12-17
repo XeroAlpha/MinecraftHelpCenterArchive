@@ -1,7 +1,7 @@
 ---
 title: Minecraft Dungeons II DLC
 date: 2026-12-16T18:30:50Z
-updated: 2026-12-16T18:44:14Z
+updated: 2026-12-16T19:44:20Z
 categories: Minecraft Dungeons II Support
 tags:
   - section_27983516571789
@@ -17,9 +17,9 @@ Players who purchased the Minecraft Dungeons II Deluxe Edition will have access 
 
 ## To Access The Humblers Awaken DLC
 
-### Make sure you have The Humblers Awaken DLC or eligible edition.
+### Make sure you have The Humblers Awaken DLC or eligible edition
 
-- *The Humblers Awaken* is a paid expansion for Minecraft Dungeons II (released December 1, 2026) and is included in the Deluxe Edition bundle.
+- *The Humblers Awaken* is a paid expansion for Minecraft Dungeons II (released December 1, 2026) and is included in the Deluxe Edition bundle. *The Humblers Awaken* will only be available on the account that purchased the Deluxe Edition or DLC.
 
 ### Redeem Any Free Bonuses (Optional)
 
