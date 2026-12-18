@@ -1,10 +1,11 @@
 ---
 title: Dedicated Server Alternate Configuration
 date: 2025-10-01T17:35:03Z
-updated: 2026-08-04T20:52:07Z
+updated: 2026-12-18T20:16:27Z
 categories: Servers
 link: https://edusupport.minecraft.net/hc/en-us/articles/41757415076884-Dedicated-Server-Alternate-Configuration
 hash:
+  an-error-occurred.: an-error-occurred
   h_01KPY19RF5ESVGN3A71998QXMT: prerequisites
   h_01KPY1TCEMFVWVS3ZEDPJSYRDK: creating-a-server
   h_01K6GD8FZSSDC17ZA8X6X054PA: step-1-download-files-to-the-appropriate-machines
@@ -29,7 +30,8 @@ For those looking to mass configure, configure an allow list, configure cross-te
 For general information about the EDU Dedicated Server, please refer to the [Dedicated Server FAQ](./Dedicated-Server-FAQ.md) article. In addition to our guide below, feel free to check out our video guide:
 
 <figure class="wysiwyg-media">
-
+<h1>An error occurred.</h1>
+Unable to execute JavaScript.
 </figure>
 
  
@@ -155,6 +157,8 @@ To configure these advanced options, you'll first want to sign into the Scriptin
 2.  Similarly to the other cells in the notebook, there are placeholder values for various fields. Of special note however is the fact that the `tooling/fetch_tenant_settings` endpoint will return the IDs of any servers you have set to be broadcasted.
 
 3.  The most important field in the tenant settings is "DedicatedServerEnabled", which *must* be set to `True` for users to see the Servers menu in the client or join servers.
+
+    **Note:** If you don't enable this setting you can proceed to the next steps and create and setup your servers. However, until you enable these settings users will be unable to join any server, token refresh may fail, and other calls via the Tooling and Scripting Notebook may fail. 
 
     ![](https://edusupport.minecraft.net/hc/article_attachments/46396885744660)
 

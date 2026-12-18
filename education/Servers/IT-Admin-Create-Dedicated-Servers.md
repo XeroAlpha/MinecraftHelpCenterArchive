@@ -1,7 +1,7 @@
 ---
 title: "IT Admin: Create Dedicated Servers"
 date: 2026-02-17T03:13:24Z
-updated: 2026-12-15T22:15:10Z
+updated: 2026-12-18T20:11:58Z
 categories: Servers
 link: https://edusupport.minecraft.net/hc/en-us/articles/46370720373908-IT-Admin-Create-Dedicated-Servers
 hash:
@@ -49,6 +49,10 @@ To begin, sign in to the [Dedicated Server Admin Portal](https://aka.ms/dedicate
 - This feature toggle controls whether Dedicated Servers can be accessed through your tenant. You will need to turn this toggle on to play on your or another tenant’s servers.
   - When it's turned off, servers won’t be available at all — Minecraft Education won’t show any server options to users in the Minecraft Education client. You can, however, still edit and create new server listings in the Admin Portal. You just won't be able to host them. 
 - **Note:** You can also enable the "Allow Teacher to Manage Servers" checkbox to allow Faculty Members to create, edit, and authenticate serves. Learn more here: [IT Admin: Create Dedicated Servers](./IT-Admin-Create-Dedicated-Servers.md)
+
+ 
+
+**Note:** If you don't enable these settings you *can* proceed to the next steps and create and setup your servers. However, until you enable these settings users will be unable to join any server, token refresh may fail, and other calls via the Tooling and Scripting Notebook may fail. 
 
 **Create a Server**
 
