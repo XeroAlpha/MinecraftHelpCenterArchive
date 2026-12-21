@@ -478,7 +478,7 @@ Here are some of the bugs that we've fixed that could be especially troubling wh
 ## Stability and Performance
 
 - Increased the size of biome ids in saved chunk data from 8 bit to 16 bit values 
-- Fixed a bug where extremely fast moving entities would cause the game to crash. Entities can now no longer move more than 16 blocks in a single tick. (For reference, an entity with Speed 255 will move ~11 blocks in a single tick.)
+- Fixed a bug where extremely fast moving entities would cause the game to crash. Entities can now no longer move more than 16 blocks in a single tick. (For reference, an entity with Speed 255 will move \~11 blocks in a single tick.)
 - Game will no longer crash when loading a world near an End City
 - Worlds created with Experimental Custom Biomes before Caves & Cliffs update will have their Custom Biomes in Chunks replaced with a default Biome (Ocean for Overworld)
 - Custom biome ids are now assigned with values starting at 30,000 and are stored in 'BiomeIdsTable' in world data so their id assignments persist for the duration of the world 

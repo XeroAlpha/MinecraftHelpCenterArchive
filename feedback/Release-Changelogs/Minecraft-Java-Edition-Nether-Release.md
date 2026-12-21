@@ -209,7 +209,7 @@ What's made of blackstone and full of Piglins and Hoglins? Bastion remnants!
 
 ## BEES
 
-- Reduced the maximum distance a bee can wander away from its home hive to ~22 blocks
+- Reduced the maximum distance a bee can wander away from its home hive to \~22 blocks
 
  
 
@@ -1349,7 +1349,7 @@ Chat component style now supports `font` property, which is resource location 
 - [MC-162665](https://bugs.mojang.com/browse/MC-162665) - Food does not drop from a campfire when it is put out with a shovel/water bottle
 - [MC-162881](https://bugs.mojang.com/browse/MC-162881) - Composter doesn't display particles when being fed composting items through a hopper
 - [MC-163254](https://bugs.mojang.com/browse/MC-163254) - Block entities, transparent blocks, water, and clouds always render in front of lightning
-- [MC-163286](https://bugs.mojang.com/browse/MC-163286) - /setblock ~ ~ ~ air destroy does not destroy liquids
+- [MC-163286](https://bugs.mojang.com/browse/MC-163286) - /setblock \~ \~ \~ air destroy does not destroy liquids
 - [MC-163333](https://bugs.mojang.com/browse/MC-163333) - Plains houses and decorations can generate in taiga villages
 - [MC-163655](https://bugs.mojang.com/browse/MC-163655) - Fire cannot be targeted like other blocks
 - [MC-163910](https://bugs.mojang.com/browse/MC-163910) - Hand animation sometimes plays for a second time with high ping

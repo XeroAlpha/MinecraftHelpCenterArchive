@@ -60,7 +60,7 @@ You can now get up to Bad Omen 5, and you only get 1 Bad Omen at a time from kil
 
 ### HERO OF THE VILLAGE:
 
-You now get an effect called Hero of the Village after successfully defending your village from a raid! The level of this effect that you get is equivalent to the Bad Omen level of the village that was raided. This effect will last for ~2 in game days and will give you great discounts on trades, with the discount dependent on the level of the effect. Villagers will also show their gratitude, so look out for your new fans in the village after you save them!
+You now get an effect called Hero of the Village after successfully defending your village from a raid! The level of this effect that you get is equivalent to the Bad Omen level of the village that was raided. This effect will last for \~2 in game days and will give you great discounts on trades, with the discount dependent on the level of the effect. Villagers will also show their gratitude, so look out for your new fans in the village after you save them!
 
 ### BELL CHANGES:
 

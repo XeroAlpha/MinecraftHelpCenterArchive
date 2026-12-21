@@ -145,7 +145,7 @@ link: https://feedback.minecraft.net/hc/en-us/articles/16116960508813-Minecraft-
 - The "hasitem" target selector argument now counts items held with the cursor ([MCPE-152002](https://bugs.mojang.com/browse/MCPE-152002))
 - Commands will still work with "concrete", but "concrete" won't be suggested in the command prompt, rather the new names will
   - "concrete" block is now split into unique instances, namely "white_concrete", "orange_concrete", "magenta_concrete", "light_blue_concrete", "yellow_concrete", "lime_concrete", "pink_concrete", "gray_concrete", "light_gray_concrete", "cyan_concrete", "purple_concrete", "blue_concrete", "brown_concrete", "green_concrete", "red_concrete", and "black_concrete"
-- Java Parity: Block states in commands will use equals instead of colon in version 1.20.0 and later. For example using the setblock command: /setblock ~ ~ ~ oak_log\["pillar_axis"="x"\] ([MCPE-168056](https://bugs.mojang.com/browse/MCPE-168056))
+- Java Parity: Block states in commands will use equals instead of colon in version 1.20.0 and later. For example using the setblock command: /setblock \~ \~ \~ oak_log\["pillar_axis"="x"\] ([MCPE-168056](https://bugs.mojang.com/browse/MCPE-168056))
 - Block states with equals don't require a space to show autocomplete options ([MCPE-168056](https://bugs.mojang.com/browse/MCPE-168056))
 
 ## **Components**
@@ -185,8 +185,8 @@ The Editor is in early development, and available for keyboard/mouse on Windows 
 
 - Dynamic properties can now optionally have default values
 - Increased Dynamic Property registration limits:
-  - Actors: ~1KB -\> 128KB
-  - World: ~10KB -\> 1MB
+  - Actors: \~1KB -\> 128KB
+  - World: \~10KB -\> 1MB
 - ScreenDisplay
   - Removed *clearTitle()*- Use *setTitle* with an empty string to clear the title
   - Updated *fadeInSeconds, staySeconds, fadeOutSeconds*to *fadeInDuration, stayDuration, fadeOutDuration* on TitleDisplayOptions (seconds to ticks)

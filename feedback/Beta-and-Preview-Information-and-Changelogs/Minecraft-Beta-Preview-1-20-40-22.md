@@ -43,7 +43,7 @@ Here’s a list of what’s new in this week's Minecraft Preview and Beta! As al
 ## **Blocks**
 
 - Fixed a bug where the wrong side of Signs would sometimes be edited ([MCPE-169067](https://bugs.mojang.com/browse/MCPE-169067))
-- Fixed an extremely rare bug (~0.000003% chance) that could cause Item Frames to not drop their item when hit or destroyed
+- Fixed an extremely rare bug (\~0.000003% chance) that could cause Item Frames to not drop their item when hit or destroyed
 
 ## **Education Toggle**
 

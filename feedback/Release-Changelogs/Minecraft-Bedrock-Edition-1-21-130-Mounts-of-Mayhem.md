@@ -541,7 +541,7 @@ Today Mounts of Mayhem charges into Minecraft, bringing a new weapon to wield, m
 - Fixed a bug that prevented Summon tool from spawning custom entities
 - Updated Settings data to be saved across sessions, users need to manually save the Settings
 - Fixed a bug which caused detached gizmo to appear during ruler drag while axis locked
-- Fixed a bug that updated the rotation range to (-360~360) for Summon tool and Brush tool
+- Fixed a bug that updated the rotation range to (-360\~360) for Summon tool and Brush tool
 - Updated the settings for UI Settings, Tutorial, Keyboard and Graphics mode, users need to manually save these settings
 - Added new IModalDialog API to create scripted dialog windows. They can be registered from IModalDialogManager, and then activated like core dialogs
 - Added new selection tool utility "Quick Move" mode that allows you to easily move the contents of a selection in any one direction. Can also specify a specific destination

@@ -214,7 +214,7 @@ Collection matcher is a shared part of predicate used for matching collections.E
 - Matcher for container component (like shulker box)
 - Fields:
   - items - optional collection matcher
-    - Note: empty items are ignored. That means container~{items:{size:3}} will only pass if there are exactly 3 non-empty stacks in container
+    - Note: empty items are ignored. That means container\~{items:{size:3}} will only pass if there are exactly 3 non-empty stacks in container
 
 ### BUNDLE_CONTENTS
 
@@ -236,7 +236,7 @@ Collection matcher is a shared part of predicate used for matching collections.E
 - Fields:
   - explosions - optional collection matcher for firework_explosion predicates
   - flight_duration - optional integer range check for flight duration
-- Example: minecraft:fireworks~{explosions:{contains:\[{shape:small_ball}\]}}\] - matches if firework has at least one explosion with small_ball shape
+- Example: minecraft:fireworks\~{explosions:{contains:\[{shape:small_ball}\]}}\] - matches if firework has at least one explosion with small_ball shape
 
 ### WRITABLE_BOOK_CONTENT
 

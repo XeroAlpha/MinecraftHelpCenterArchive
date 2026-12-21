@@ -29,7 +29,7 @@ Syntax: spawnpoint \[targets\] \[pos\] \[angle\]\
 Syntax: setworldspawn \[pos\] \[angle\]\
 New parameters:
 
-- angle - Floating point angle in degrees. Supports the relative ~ modifier
+- angle - Floating point angle in degrees. Supports the relative \~ modifier
 
 ## CUSTOMIZED WORLD GENERATION
 

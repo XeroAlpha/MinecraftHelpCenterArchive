@@ -96,7 +96,7 @@ Ghastling is a young version of the Happy Ghast mob.
 
 - Can be tempted and fed using Snowballs
 - Will grow up into a Happy Ghast after about 20 minutes (or faster if fed Snowballs)
-- Can be summoned using the command: "/summon happy_ghast ~ ~ ~ ~ ~ minecraft:spawn_baby"
+- Can be summoned using the command: "/summon happy_ghast \~ \~ \~ \~ \~ minecraft:spawn_baby"
 
 #### Happy Ghast
 

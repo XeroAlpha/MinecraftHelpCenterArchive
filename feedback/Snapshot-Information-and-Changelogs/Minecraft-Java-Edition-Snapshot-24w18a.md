@@ -497,7 +497,7 @@ Fields:
 
 #### run_function
 
-An Entity Effect that runs a Command Function. The execution entity the effect is executing for is represented as @s and ~ ~ ~ is the position of the event.
+An Entity Effect that runs a Command Function. The execution entity the effect is executing for is represented as @s and \~ \~ \~ is the position of the event.
 
 Fields:
 

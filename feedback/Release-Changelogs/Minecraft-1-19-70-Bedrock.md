@@ -234,14 +234,14 @@ Commands, recipes, loot tables, etc. will still work with *wool* and an aux valu
 
 - Fixed a crash with deferred command execution when the executing actor is removed before execution ([MCPE-165374](https://bugs.mojang.com/browse/MCPE-165374))
 - Summon command no longer causes some entities to be spawned in at an angle
-- Removed support for field "data" in commands /clone, /execute, /fill, /setblock and /testforblock beyond version 1.19.70, eg. /setblock ~ ~ ~ minecraft:wool 1 will only have its equivalent /setblock ~ ~ ~ minecraft:wool \["color":"orange"\] supported
+- Removed support for field "data" in commands /clone, /execute, /fill, /setblock and /testforblock beyond version 1.19.70, eg. /setblock \~ \~ \~ minecraft:wool 1 will only have its equivalent /setblock \~ \~ \~ minecraft:wool \["color":"orange"\] supported
   - Here are some additional examples\[JW1\] \[JW2\] \[JW3\] :
-    - /setblock \~\~~ green_wool \[\] \[\] is equivalent to the old 0
-    - /setblock \~\~~ wood \["wood_type": "oak"\]
-    - /setblock \~\~~ coral \["dead_bit" : true , "coral_color" : "blue" \]
-    - /setblock \~\~~ coral_fan \["coral_fan_direction" : 1, "coral_color" : "pink"\]
-    - /setblock \~\~~ wool \["color": "blue"\]
-    - /fill ~ ~ ~ ~5 ~5 ~5 gold_block \[\] replace air
+    - /setblock \~\~\~ green_wool \[\] \[\] is equivalent to the old 0
+    - /setblock \~\~\~ wood \["wood_type": "oak"\]
+    - /setblock \~\~\~ coral \["dead_bit" : true , "coral_color" : "blue" \]
+    - /setblock \~\~\~ coral_fan \["coral_fan_direction" : 1, "coral_color" : "pink"\]
+    - /setblock \~\~\~ wool \["color": "blue"\]
+    - /fill \~ \~ \~ \~5 \~5 \~5 gold_block \[\] replace air
   - More information about commands can be found at learn.microsoft.com/minecraft/creator/commands
 - Volume arguments no longer floor the selector's position ([MCPE-162237](https://bugs.mojang.com/browse/MCPE-162237))
 - Selecting targets by volume will now select all entities whose hitbox collides with the volume box. This is versioned for 1.19.70 and later ([MCPE-162237](https://bugs.mojang.com/browse/MCPE-162237))

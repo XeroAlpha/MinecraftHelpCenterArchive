@@ -51,7 +51,7 @@ place structure \<structure\> \[pos\]
 - pool: The namespaced id of a template pool to start generating
 - start: The namespaced id name of a jigsaw to use as the starting anchor
 - depth: The maximum number of jigsaw connections to traverse during placement
-- pos: The position to use as the origin for the generation (if omitted, ~ ~ ~ is used)
+- pos: The position to use as the origin for the generation (if omitted, \~ \~ \~ is used)
 
 ## LOOT TABLES
 

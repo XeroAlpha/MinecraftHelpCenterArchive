@@ -1351,20 +1351,20 @@ The item predicate syntax (used in execute if\|unless items and clear comman
       - On the other hand, /clear @s diamond_pickaxe will match any Diamond Pickaxe, irrespective of damage
     - Exact matching of component values applies even for the minecraft:custom_data component
   - \<component_id\> - check if component exists
-  - \<predicate_id\>~\<value\> - check item sub-predicate
+  - \<predicate_id\>\~\<value\> - check item sub-predicate
     - \<value\> is a representation of item sub-predicate in SNBT format (but otherwise the same as those used for advancement and loot table JSON files)
-    - Example: \*\[damage~{durability:{min:3}}\] will match any stack with at least 3 uses left
+    - Example: \*\[damage\~{durability:{min:3}}\] will match any stack with at least 3 uses left
 - The special name minecraft:count can be used for matching the stack size
   - count=\<positive int\> will pass only when the stack size equals the given value
-  - count~\<int range\> will pass when the stack size is in the specified range
-    - Example: \*\[count~{max:2}\] will match any stack with count \<= 2
+  - count\~\<int range\> will pass when the stack size is in the specified range
+    - Example: \*\[count\~{max:2}\] will match any stack with count \<= 2
   - count will always pass
 - Any \<test\> entry can be negated by prefixing with !
   - Example: \*\[!count=1\] will match any stack that has count other than 1
 - \<test\> elements can be also joined with \| to check multiple alternatives
   - Example: \*\[!damage\|damage=0\] will look for items without damage component or with 0 damage
 - The syntax for NBT partial matching with custom data ({}) has been replaced by the custom_data predicate
-  - So stick{a:2} becomes stick\[custom_data~{a:2}\]
+  - So stick{a:2} becomes stick\[custom_data\~{a:2}\]
   - This predicate uses the pre-existing NBT partial match behavior
     - This requires that all tags specified in the predicate are present on the target item, but additional ones may be ignored
     - Lists in the target must contain all items specified in the predicate, but additional may be present and order is ignored
@@ -1512,7 +1512,7 @@ Item predicate format has been updated:
   - Note: some components, like minecraft:enchantments have default values, so they will always match
 - These sub-predicates can also be referenced in commands such as /clear and /execute if\|unless items
 - The minecraft:custom_data predicate now accepts both SNBT data written as a string (existing format) and unflattened tags
-  - That means that \*\[custom_data~{a:1}\] and \*\[custom_data~"{a:1}"\] are equivalent
+  - That means that \*\[custom_data\~{a:1}\] and \*\[custom_data\~"{a:1}"\] are equivalent
   - Flattened string format has been kept since NBT type information can't be expressed in JSON
 - Many new sub-predicates have been introduced
 
@@ -1581,7 +1581,7 @@ After:
 - Matcher for container component (like Shulker Box)
 - Fields:
   - items - optional collection matcher
-    - Note: empty items are ignored. That means container~{items:{size:3}} will only pass if there are exactly 3 non-empty stacks in container
+    - Note: empty items are ignored. That means container\~{items:{size:3}} will only pass if there are exactly 3 non-empty stacks in container
 
 ###### bundle_contents
 
@@ -1603,7 +1603,7 @@ After:
 - Fields:
   - explosions - optional collection matcher for firework_explosion predicates
   - flight_duration - optional integer range check for flight duration
-- Example: minecraft:fireworks~{explosions:{contains:\[{shape:small_ball}\]}}\] - matches if firework has at least one explosion with small_ball shape
+- Example: minecraft:fireworks\~{explosions:{contains:\[{shape:small_ball}\]}}\] - matches if firework has at least one explosion with small_ball shape
 
 ###### writable_book_content
 

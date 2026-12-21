@@ -53,7 +53,7 @@ If you find any bugs, be sure to report them here! Click here to give us feedbac
 - Fixed a crash when a player used an Ender pearl to teleport through an End gateway in a converted world
 - Converted worlds with DLC applied again have the DLC applied when downloaded to another console on the same XBL account
 - Splash text no longer pulses really quickly when cancelling out of a level load
-- HUD opacity now changes to max for ~5 seconds and fades back to what you have set in options after changing hotbar slots
+- HUD opacity now changes to max for \~5 seconds and fades back to what you have set in options after changing hotbar slots
 - Players should now get more correct messaging when blocked on connecting to a partner server
 - Players can now reenter partner servers without having to restart the game (Android only)
 - Drift has been reduced in creative flight mode and players won't drop out of flight by touching the ground.

@@ -233,7 +233,7 @@ It's time for a new Minecraft Preview and Beta! We’d love your feedback on bun
 ## Stability and Performance
 
 - Increased the size of biome ids in saved chunk data from 8 bit to 16 bit values
-- Fixed a bug where extremely fast moving entities would cause the game to crash. Entities can now no longer move more than 16 blocks in a single tick. (For reference, an entity with Speed 255 will move ~11 blocks in a single tick.)
+- Fixed a bug where extremely fast moving entities would cause the game to crash. Entities can now no longer move more than 16 blocks in a single tick. (For reference, an entity with Speed 255 will move \~11 blocks in a single tick.)
 - Game will no longer crash when loading a world near an End City
 
 # Experimental Technical Updates

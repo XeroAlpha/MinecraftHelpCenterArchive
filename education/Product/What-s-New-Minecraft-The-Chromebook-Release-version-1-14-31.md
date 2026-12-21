@@ -69,7 +69,7 @@ Chromebook requirements:
 
 - Chrome OS version 83 or newerFAQ on updating at the bottom of the page
 - [Device that supports Play Store apps](https://www.chromium.org/chromium-os/chrome-os-systems-supporting-android-apps)
-- ~500 MB Hard Drive storage free (250MB client + Space for worlds) per account on the device
+- \~500 MB Hard Drive storage free (250MB client + Space for worlds) per account on the device
 
  
 

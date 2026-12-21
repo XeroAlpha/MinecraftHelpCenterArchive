@@ -88,7 +88,7 @@ Possible sources and targets:
 - entity \<selector\> \<slot\>
 - block \<x\> \<y\> \<z\> \<slot\>
 
-For example, /item block ~ ~ ~ container.0 copy entity @s enderchest.0 will copy first item from player’s enderchest to first slot of container player is currently standing on.
+For example, /item block \~ \~ \~ container.0 copy entity @s enderchest.0 will copy first item from player’s enderchest to first slot of container player is currently standing on.
 
 ## LOOT TABLES
 

@@ -196,7 +196,7 @@ link: https://feedback.minecraft.net/hc/en-us/articles/360004784612-Minecraft-Ja
 - [MC-128690](https://bugs.mojang.com/browse/MC-128690) - Water does not flow sideways when there’s no block below it
 - [MC-130270](https://bugs.mojang.com/browse/MC-130270) - Iron golem spawning inside blocks
 - [MC-130530](https://bugs.mojang.com/browse/MC-130530) - Water source block gets destroyed from downwards flowing water
-- [MC-131094](https://bugs.mojang.com/browse/MC-131094) - Projectiles ignore collisions for ~1 block after spawned
+- [MC-131094](https://bugs.mojang.com/browse/MC-131094) - Projectiles ignore collisions for \~1 block after spawned
 - [MC-131462](https://bugs.mojang.com/browse/MC-131462) - Coordinate math error causes structure not to generate and possibly other issues
 - [MC-131768](https://bugs.mojang.com/browse/MC-131768) - Models’ predicates are inverted
 - [MC-131773](https://bugs.mojang.com/browse/MC-131773) - Comparators from command blocks no longer output results properly
@@ -220,7 +220,7 @@ link: https://feedback.minecraft.net/hc/en-us/articles/360004784612-Minecraft-Ja
 - [MC-130270](https://bugs.mojang.com/browse/MC-130270) - Iron golem spawning inside blocks
 - [MC-130480](https://bugs.mojang.com/browse/MC-130480) - Input range entry and limits are reversed in error messages
 - [MC-130547](https://bugs.mojang.com/browse/MC-130547) - Objective minecraft.used only ticks up when placing a block from a stack of 2 or more items
-- [MC-131094](https://bugs.mojang.com/browse/MC-131094) - Projectiles ignore collisions for ~1 block after spawned
+- [MC-131094](https://bugs.mojang.com/browse/MC-131094) - Projectiles ignore collisions for \~1 block after spawned
 - [MC-131599](https://bugs.mojang.com/browse/MC-131599) - Opening player inventory with visible recipe book after using beacon causes crash
 - [MC-132002](https://bugs.mojang.com/browse/MC-132002) - Ender dragon respawns when upgrading from 1.12 to 1.13-pre3
 - [MC-132064](https://bugs.mojang.com/browse/MC-132064) - Swimming state does not end when teleporting / jumping out of water

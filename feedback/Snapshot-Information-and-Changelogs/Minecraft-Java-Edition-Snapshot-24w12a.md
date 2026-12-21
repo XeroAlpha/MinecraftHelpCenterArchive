@@ -167,27 +167,27 @@ The item predicate syntax (used in execute if\|unless items and clear comman
   - \<component_id\>=\<value\> - match exact value of component (same as in previous format)
     - \<value\> is a representation of component value in SNBT format (same as in item give argument)
   - \<component_id\> - check if component exists
-  - \<predicate_id\>~\<value\> - check item sub-predicate
+  - \<predicate_id\>\~\<value\> - check item sub-predicate
     - \<value\> is a representation of item sub-predicate in SNBT format (but otherwise same as one used for advancement and loot table JSON files)
-    - Example: \*\[damage~{durability:{min:3}}\] will match any stack with at least 3 uses left
+    - Example: \*\[damage\~{durability:{min:3}}\] will match any stack with at least 3 uses left
 - The special name minecraft:count can be used for matching the stack size
   - count=\<positive int\> will pass only when the stack size equals the given value
-  - count~\<int range\> will pass when the stack size is in the specified range
-    - Example: \*\[count~{max:2}\] will match any stack with count \<= 2
+  - count\~\<int range\> will pass when the stack size is in the specified range
+    - Example: \*\[count\~{max:2}\] will match any stack with count \<= 2
   - count will always pass
 - Any \<test\> entry can be negated by prefixing with !
   - Example: \*\[!count=1\] will match any stack that has count other than 1
 - \<test\> elements can be also joined with \| to check multiple alternatives
   - Example: \*\[!damage\|damage=0\] will look for items without damage component or with 0 damage
 - The syntax for custom data partial matching ({}) has been removed in favor of using custom_data predicates
-  - So stick{a:2} becomes stick\[custom_data~{a:2}\]
+  - So stick{a:2} becomes stick\[custom_data\~{a:2}\]
 
 ### PREDICATES
 
 #### ITEM SUB-PREDICATES
 
 - Predicate minecraft:custom_data now accepts both SNBT data written as a string (existing format) and unflattened tags
-  - That means that \*\[custom_data~{a:1}\] and \*\[custom_data~"{a:1}"\] are equivalent
+  - That means that \*\[custom_data\~{a:1}\] and \*\[custom_data\~"{a:1}"\] are equivalent
   - Flattened string format has been kept since NBT type information can't be expressed in JSON
 
 #### ENTITY SUB-PREDICATES

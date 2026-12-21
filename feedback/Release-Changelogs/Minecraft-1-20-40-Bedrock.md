@@ -144,7 +144,7 @@ Certain Enchanted Books now have a high chance of generating in some structures:
 **Blocks**
 
 - Fixed a bug where the wrong side of Signs would sometimes be edited ([MCPE-169067](https://bugs.mojang.com/browse/MCPE-169067))
-- Fixed an extremely rare bug (~0.000003% chance) that could cause Item Frames to not drop their item when hit or destroyed
+- Fixed an extremely rare bug (\~0.000003% chance) that could cause Item Frames to not drop their item when hit or destroyed
 - Third person camera no longer phases through the lower part of Cauldron ([MCPE-173010](https://bugs.mojang.com/browse/MCPE-173010))
 - Falling in Powder Snow no longer causes any damage, no matter the height fallen from ([MCPE-174859](https://bugs.mojang.com/browse/MCPE-174859))
 - Lightweight mobs and entities wearing Leather Boots once again sink into the top layer of Powder Snow when falling from a height of more than two and a half blocks

@@ -46,7 +46,7 @@ New syntax:
 - /item replace \<target\> from \<source\> \[\<modifier\>\] - copies item for source to target(s), optionally applying modifier
 - /item modify \<target\> \<modifier\> - modifies item (without copying)
 
-For example, /item replace block ~ ~ ~ container.0 from entity @s enderchest.0 will copy first item from player’s enderchest to first slot of container player is currently standing on.
+For example, /item replace block \~ \~ \~ container.0 from entity @s enderchest.0 will copy first item from player’s enderchest to first slot of container player is currently standing on.
 
 # FIXED BUGS IN 21W19A
 

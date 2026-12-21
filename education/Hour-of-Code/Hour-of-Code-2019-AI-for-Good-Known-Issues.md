@@ -52,4 +52,4 @@ We will provide updates on the “AI for Good” experience through our official
 
  
 
-~ The Minecraft Education Team
+\~ The Minecraft Education Team

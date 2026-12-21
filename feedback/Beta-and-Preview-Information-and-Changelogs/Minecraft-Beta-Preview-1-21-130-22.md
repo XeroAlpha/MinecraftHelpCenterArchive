@@ -64,8 +64,7 @@ It's time for another Preview and Beta release featuring our upcoming game drop,
 
 > **Developer's Note:** *In an upcoming Preview release, the spear's lunge enchantment will consume hunger points instead of causing durability damage, mirroring the change in* [*Java Snapshot 25w43a*](../Snapshot-Information-and-Changelogs/Minecraft-Java-Edition-Snapshot-25w43a.md)*.*
 
-### \
-Zombie Horse[](https://dev.azure.com/dev-mc/Minecraft/_wiki/wikis/Minecraft.wiki/30620/R21U13-2-Preview?anchor=zombie-horse)
+###  Zombie Horse[](https://dev.azure.com/dev-mc/Minecraft/_wiki/wikis/Minecraft.wiki/30620/R21U13-2-Preview?anchor=zombie-horse)
 
 - The tooltip displayed when attempting to mount an untamed Zombie Horse has been changed from "Ride" to "Mount"
 - Zombie Horse now has the correct spawn category of "monster" ([MCPE-229451](https://bugs.mojang.com/browse/MCPE-229451))
@@ -166,7 +165,7 @@ Zombie Horse[](https://dev.azure.com/dev-mc/Minecraft/_wiki/wikis/Minecraft.wiki
 
 ## Editor[](https://dev.azure.com/dev-mc/Minecraft/_wiki/wikis/Minecraft.wiki/30620/R21U13-2-Preview?anchor=editor)
 
-- Fixed a bug that updated the rotation range to (-360~360) for Summon tool and Brush tool
+- Fixed a bug that updated the rotation range to (-360\~360) for Summon tool and Brush tool
 - Updated the settings for UI Settings, Tutorial, Keyboard and Graphics mode, users need to manually save these settings
 - Added new `IModalDialog` API to create scripted dialog windows. They can be registered from `IModalDialogManager`, and then activated like core dialogs
 - Added new selection tool utility "Quick Move" mode that allows you to easily move the contents of a selection in any one direction. Can also specify a specific destination.

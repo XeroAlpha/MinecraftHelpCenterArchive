@@ -44,7 +44,7 @@ Coordinates
 
 - Commands recognize two types of locations, true location, and relative location.\
   True coordinates correspond to the unique location of a spot in game (the map shows your character’s true coordinate).\
-- Relative coordinates correspond to (x, y, z) distances from the location of the in-game character, and are represented using the tilde sign (~).\
+- Relative coordinates correspond to (x, y, z) distances from the location of the in-game character, and are represented using the tilde sign (\~).\
 
 When you load into the game, you do not automatically start at 0,0,0. The easiest way to see the location where you are is to use Show Coordinates. (Remember: Cheats must be turned on to use this option.)
 

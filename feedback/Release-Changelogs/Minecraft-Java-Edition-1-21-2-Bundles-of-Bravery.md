@@ -499,7 +499,7 @@ Parameters:
 
 - target: The entity to rotate
 - rotation: Two rotation values in degrees denoting horizontal and vertial rotation
-  - May use relative (~) coordinate notation to specify rotation relative to current context rotation
+  - May use relative (\~) coordinate notation to specify rotation relative to current context rotation
 - facingLocation: The coordinates of a location in the world for the rotated entity to face
 - facingTarget: An entity for the rotated entity to face
 - facingAnchor: Specifies the anchor of the facingTarget entity to rotate towards - feet or eyes (by default feet)

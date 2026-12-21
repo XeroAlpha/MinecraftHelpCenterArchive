@@ -60,7 +60,7 @@ As always, you can send us all your feedback and ideas at [aka.ms/MC120Feedback
 
 ## **Commands**
 
-- Removed support for field "data" in commands /clone, /execute, /fill, /setblock and /testforblock beyond version 1.19.70, eg. */setblock ~ ~ ~ minecraft:wool 1*will only have its equivalent */setblock ~ ~ ~ minecraft:wool \["color":"orange"\]* supported
+- Removed support for field "data" in commands /clone, /execute, /fill, /setblock and /testforblock beyond version 1.19.70, eg. */setblock \~ \~ \~ minecraft:wool 1*will only have its equivalent */setblock \~ \~ \~ minecraft:wool \["color":"orange"\]* supported
 - Volume arguments no longer floor the selector's position ([MCPE-162237](https://bugs.mojang.com/browse/MCPE-162237))
 - Selecting targets by volume will now select all entities whose hitbox collides with the volume box. This is versioned for 1.19.70 and later ([MCPE-162237](https://bugs.mojang.com/browse/MCPE-162237))
 - Previous behavior works as expected on versions less than 1.19.70

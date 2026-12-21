@@ -529,7 +529,7 @@ The following condition allows a loot entry to be selected only when the loot co
 
 - Added version 2 of the structure (.mcstructure) file format
   - The block_indices arrays are now stored as NBT IntArrayTags instead of a ListTag containing one IntTag per block, which significantly reduces the time and memory needed to save and load structures
-  - The second block_indices array is now optional in version 2 structure (.mcstructure) files, and is left out when nothing is stored in the extra block layer, making those files ~50% smaller
+  - The second block_indices array is now optional in version 2 structure (.mcstructure) files, and is left out when nothing is stored in the extra block layer, making those files \~50% smaller
   - Version 1 structures still load correctly, and are upgraded to version 2 the next time they are saved
 
 ### Block Components

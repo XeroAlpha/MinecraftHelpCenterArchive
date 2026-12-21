@@ -47,7 +47,7 @@ New command that places a configured feature at a given location. Syntax: place
 Parameters:
 
 - id: The namespaced id of a configured feature to place
-- pos: The position to use as the origin for the feature placement (if omitted, ~ ~ ~ is used)
+- pos: The position to use as the origin for the feature placement (if omitted, \~ \~ \~ is used)
 
 ## CONFIGURABLE CAVES
 

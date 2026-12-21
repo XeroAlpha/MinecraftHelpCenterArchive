@@ -22,8 +22,7 @@ Follow the steps outlined below to seamlessly cancel your subscription and/or di
 \
 [![Cancelling Minecraft Education Licenses YouTube link](https://edusupport.minecraft.net/hc/article_attachments/50848832124692)](https://www.youtube.com/watch?v=8hokSk4lUx4)
 
-### Step 1: Unassign all licenses\
-In order to request a refund, you must first unassign all licenses for Minecraft Education from users.
+### Step 1: Unassign all licenses In order to request a refund, you must first unassign all licenses for Minecraft Education from users.
 
 - Sign into the Microsoft Admin Center with your Administrator work or school account.
   - Note: Your work or school account will end with a domain like "minecraft.edu" or "schoolname.org". If you're using a Commercial license it will likely end in "\[somnething\].onmicrosoft.com". It generally won't end with "Outlook.com", "Gmail.com", or similar.

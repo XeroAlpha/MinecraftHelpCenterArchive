@@ -166,7 +166,7 @@ Parameters:
 - [MC-161156](https://bugs.mojang.com/browse/MC-161156) - Silverfish and endermites appear black on soul sand
 - [MC-161259](https://bugs.mojang.com/browse/MC-161259) - Using the carrot on a stick while riding a pig plays no hand animation
 - [MC-162881](https://bugs.mojang.com/browse/MC-162881) - Composter doesn’t display particles when being fed composting items through a hopper
-- [MC-163286](https://bugs.mojang.com/browse/MC-163286) - /setblock ~ ~ ~ air destroy does not destroy liquids
+- [MC-163286](https://bugs.mojang.com/browse/MC-163286) - /setblock \~ \~ \~ air destroy does not destroy liquids
 - [MC-164184](https://bugs.mojang.com/browse/MC-164184) - Breaking a shulker box with contents in Creative mode drops the block at an incorrect location
 - [MC-164948](https://bugs.mojang.com/browse/MC-164948) - Entity shadow renders through transparent blocks
 - [MC-167077](https://bugs.mojang.com/browse/MC-167077) - Foxes sleep on top of honey blocks, even in broad daylight

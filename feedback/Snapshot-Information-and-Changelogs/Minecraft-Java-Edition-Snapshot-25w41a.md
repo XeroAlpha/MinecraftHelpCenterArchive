@@ -432,10 +432,10 @@ The flags predicate now supports new values:
 
 #### Item Predicates
 
-- Item predicate in command form (\<item\>\[predicate~{...},component={...}\]) has been extended to accept empty predicates for any component type
+- Item predicate in command form (\<item\>\[predicate\~{...},component={...}\]) has been extended to accept empty predicates for any component type
 - Similarily to component predicates in data, those empty entries only check for component existence
 - Existing shorter syntax for checking component existence remains unchanged
-  - That means \*\[instrument\] and \*\[instrument~{}\] are equivalent
+  - That means \*\[instrument\] and \*\[instrument\~{}\] are equivalent
 
 ### Enchantments
 

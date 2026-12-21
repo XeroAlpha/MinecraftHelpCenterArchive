@@ -635,7 +635,7 @@ Snowier snow!
 Modifies the item or block inventory.\
 This command has three forms:\
 Possible sources and targets:\
-For example, /item replace block ~ ~ ~ container.0 from entity @s enderchest.0 will copy the first item from the player’s Ender Chest to the first slot of a container that the player is currently standing on.
+For example, /item replace block \~ \~ \~ container.0 from entity @s enderchest.0 will copy the first item from the player’s Ender Chest to the first slot of a container that the player is currently standing on.
 
 - /item replace \<target\> with \<item stack\> \[\<count\>\] - the same as old replaceitem
 - /item replace \<target\> from \<source\> \[\<modifier\>\] - copies an item for source to target(s), optionally applying a modifier
@@ -877,7 +877,7 @@ Changes to resource packs for version 7:
 - [MC-111534](https://bugs.mojang.com/browse/MC-111534) - The firework rocket use statistic doesn't count rockets used for elytra boosting
 - [MC-112147](https://bugs.mojang.com/browse/MC-112147) - Lava burning items or XP orbs sound muted when "Friendly Creatures" slider is turned off
 - [MC-113177](https://bugs.mojang.com/browse/MC-113177) - Shulkers cannot be pushed inside non-solid blocks
-- [MC-114796](https://bugs.mojang.com/browse/MC-114796) - Overworld nether portals outside of the world border (up to ~128m from the border) are considered valid
+- [MC-114796](https://bugs.mojang.com/browse/MC-114796) - Overworld nether portals outside of the world border (up to \~128m from the border) are considered valid
 - [MC-117653](https://bugs.mojang.com/browse/MC-117653) - Recipes and advancements are not granted while most GUIs are open
 - [MC-118757](https://bugs.mojang.com/browse/MC-118757) - Increasing Game State Rain Level values make the game increasingly laggier and distorts UI
 - [MC-119051](https://bugs.mojang.com/browse/MC-119051) - Random transparent line in shulker box GUI texture

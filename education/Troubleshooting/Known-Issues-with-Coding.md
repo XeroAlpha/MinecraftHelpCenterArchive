@@ -136,7 +136,7 @@ For Windows 10/11 Users:\
 Navigate to \`C:\Users\USERNAME\AppData\Local\Temp\\\` and delete the contents within the \`minecraftpe\` folder.\
 \
 For macOS Users:\
-Go to \`~/Library/WebKit/com.microsoft.minecraftpe\` and clear the contents of this folder.\
+Go to \`\~/Library/WebKit/com.microsoft.minecraftpe\` and clear the contents of this folder.\
 \
 For Chromebook Users:\
 Access \`Settings\` \> \`Apps\` \> \`Manage Your Apps\` \> \`MEE\` \> \`Storage and Permissions\` \> \`Storage & Cache\`.\

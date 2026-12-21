@@ -127,7 +127,7 @@ Your thoughts on the game continue to shape new updates so please upvote and rep
 - Mounted entities are no longer immune to Wind Charge projectile damage
 - Wind charges now work the same on all terrain
 - Crouching no longer affects wind charge knockback / jump amount
-- Wind charges used by the player aimed straight down now knock the player upward ~6 blocks instead of ~2.5
+- Wind charges used by the player aimed straight down now knock the player upward \~6 blocks instead of \~2.5
 - Latency related fall damage when using a Wind Charge will occur less often
 - The launch position of the Wind Charge has been adjusted so it no longer fires too far from the player
 
