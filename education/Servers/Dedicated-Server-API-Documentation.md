@@ -1,249 +1,251 @@
 ---
 title: Dedicated Server API Documentation
 date: 2026-09-18T17:07:08Z
-updated: 2026-12-10T19:47:24Z
+updated: 2026-12-22T19:08:13Z
 categories: Servers
 link: https://edusupport.minecraft.net/hc/en-us/articles/53703908318868-Dedicated-Server-API-Documentation
 hash:
-  h_01M9GHWW70N5H52V23D762RXB8: table-of-contents
-  h_01M9GHWW700KA5GTCJWA4HW00G: 1-overview
-  h_01M9GHWW70KFYEHHYMDA8NSDHD: 13-api-versions-and-authentication
-  h_01M9GHWW70VG9F4845XRHSW7SP: 11-how-to-find-your-tenant-id
-  h_01M9GHWW70JFNMWF6TV3ERBEE8: 12-all-errors
+  h_01M9GRNPNXAKW9Q870HKS1GJT0: table-of-contents
+  h_01M9GRNPNX65M52AQV7MPA2TWG: 1-overview
+  h_01M9GRNPNXSRQW4CT90X9R43ME: 13-api-versions-and-authentication
+  h_01M9GRNPNYE3JRM5MBT174KG8R: 11-how-to-find-your-tenant-id
+  h_01M9GRNPNYWZYHRC83BNWBSRNC: 12-all-errors
   overview-all-errors-400: "400"
-  h_01M9GHWW70M2WSDD1JW24YY9BN: 400---cross-tenant-is-not-enabled-for-this-server
-  h_01M9GHWW70JFD315XHYH4P5RJT: 400---cross-tenant-is-not-enabled-for-this-tenant
-  h_01M9GHWW70943GY05MC0440DCH: 400---invalid-tenantid-entered
-  h_01M9GHWW70Z49SQNQ4Y8B9HFEM: 400---ip-address-information-incomplete
-  h_01M9GHWW70QNP9WGF17W1NEDM1: 400---request-was-malformed
-  h_01M9GHWW70Y7EGVP5Q0649D35T: 400---server-is-disabled-enable-server-before-use
-  h_01M9GHWW70H0B22FDM4W0NAYTQ: 400---unable-to-decrypt-the-password
-  h_01M9GHWW712NX9S6V1JF4EZY13: 400---unsupported-transport-type
+  h_01M9GRNPNYC1PFYYVK5Z3WAGS0: 400---cross-tenant-is-not-enabled-for-this-server
+  h_01M9GRNPNY6H4YTKEZJ4CJSDGS: 400---cross-tenant-is-not-enabled-for-this-tenant
+  h_01M9GRNPNYWJDNT0PT28V3VB4T: 400---invalid-tenantid-entered
+  h_01M9GRNPNYSZEQ5VM40E7V9RR2: 400---ip-address-information-incomplete
+  h_01M9GRNPNY2H7BBZRBFDT1HF4R: 400---request-was-malformed
+  h_01M9GRNPNY79EMV12Z1DB2RQZF: 400---server-is-disabled-enable-server-before-use
+  h_01M9GRNPNYDNYNBMX5NX3B31B0: 400---unable-to-decrypt-the-password
+  h_01M9GRNPNY14KW8SAVDD37DPT6: 400---unsupported-transport-type
   overview-all-errors-401: "401"
-  h_01M9GHWW71XCE6FPRGBYVJV9PT: 401---invalid-token
+  h_01M9GRNPNYH2G7HKN0A68CAPMB: 401---invalid-token
   overview-all-errors-403: "403"
-  h_01M9GHWW71TCR3JQX33BYNPNN3: 403---dedicated-server-is-not-enabled-for-this-tenant
-  h_01M9GHWW718J1CC5THXHPAZ46Y: 403---insufficient-partner-permissions
-  h_01M9GHWW710744J9J683BEN54T: 403---missing-or-incorrect-password
-  h_01M9GHWW71A9BZ11TVEA9ST33D: 403---must-be-server-owner-to-perform-request
-  h_01M9GHWW71179ET5T39X15B398: 403---requires-admin-level-permissions
-  h_01M9GHWW71PXG0ADX7EACBFBG5: 403---server-is-not-available-in-your-tenant
+  h_01M9GRNPNYRN5D42RN26XQC767: 403---dedicated-server-is-not-enabled-for-this-tenant
+  h_01M9GRNPNYJN8F5QZTWKM2WZSS: 403---insufficient-partner-permissions
+  h_01M9GRNPNYYEXT454KPYJEVQ4V: 403---missing-or-incorrect-password
+  h_01M9GRNPNYKGEJT755CJHA0YB8: 403---must-be-server-owner-to-perform-request
+  h_01M9GRNPNYVM7ZVBN57K4WERRR: 403---requires-admin-level-permissions
+  h_01M9GRNPNYENT8X7JJKE9CTTCG: 403---server-is-not-available-in-your-tenant
   overview-all-errors-404: "404"
-  h_01M9GHWW71KXEYBMTTTB2HG895: 404---resources-not-found
-  h_01M9GHWW71VMPH9NM0MH3T5TJR: 404---server-hosting-information-not-found-server-may-not-be-online
-  h_01M9GHWW71N5FDTKF23PWGBCZ1: 404---server-invite-not-found
-  h_01M9GHWW714V9KZ8K0HXSCTQY0: 404---servers-not-found
-  h_01M9GHWW71DNC74VBYJC1ZS7B2: 404---tenant-specific-server-information-not-found
+  h_01M9GRNPNYKEXZY3DBBVEWD1MF: 404---resources-not-found
+  h_01M9GRNPNY5QV4Z23DAP3H36XN: 404---server-hosting-information-not-found-server-may-not-be-online
+  h_01M9GRNPNZ16M0W58NTX160VKR: 404---server-invite-not-found
+  h_01M9GRNPNZVSAKFTHTM58K60N0: 404---servers-not-found
+  h_01M9GRNPNZHYAMDHKKF7VD76AA: 404---tenant-specific-server-information-not-found
   overview-all-errors-409: "409"
-  h_01M9GHWW712VK7GJCJAPW3MXTM: 409---invite-already-sent
+  h_01M9GRNPNZ3SPFSZCA7QPQPCWR: 409---invite-already-sent
   overview-all-errors-500: "500"
-  h_01M9GHWW71X38F08JAMDEAF932: 500---internal-server-error
-  h_01M9GHWW7182RS6FE3G9ZYF74H: 2-client-endpoints
-  h_01M9GHWW71V33P6VSS47BRPGYF: 25-get-
-  h_01M9GHWW730HYTNX1VF3F8EKMA: 21-post-
+  h_01M9GRNPNZPD5S3HYM56D5NJP2: 500---internal-server-error
+  h_01M9GRNPNZKKHD93PPQDTCRZXW: 2-client-endpoints
+  h_01M9GRNPNZ86HPNNCCCN0BA9MB: 25-get-
+  h_01M9GRNPNZW23QPRGQ5CP6XG8B: 21-post-
   client-endpoints-client-check_server_access-explanation: overview
   client-endpoints-client-check_server_access-examples: examples
   client-endpoints-client-check_server_access-errors: errors
-  h_01M9GHWW7365RGCMGRY68WQMAA: 400---request-was-malformed-1
-  h_01M9GHWW73FMDB2C7XFMDFWMTZ: 401---invalid-token-1
-  h_01M9GHWW73P5EW7VCVA844B5QA: 403---dedicated-server-is-not-enabled-for-this-tenant-1
-  h_01M9GHWW73J341SZPDJTGWQ3PV: 403---server-is-not-available-in-your-tenant-1
-  h_01M9GHWW73BMVCPE2QTNKR0NT8: 404---servers-not-found-1
-  h_01M9GHWW73SEYH7QE6EQZPBZXN: 22-get-
+  h_01M9GRNPNZ5FFP6MF60CMZT84X: 400---request-was-malformed-1
+  h_01M9GRNPNZFPPQ2G83YESBRMH1: 401---invalid-token-1
+  h_01M9GRNPNZHBJJ6Z2FKQASPW9N: 403---dedicated-server-is-not-enabled-for-this-tenant-1
+  h_01M9GRNPNZK9DJ0944ESCRC566: 403---server-is-not-available-in-your-tenant-1
+  h_01M9GRNPNZQEV8H1J7MDEE41JP: 404---servers-not-found-1
+  h_01M9GRNPNZ8ZX7W2SXGCEEJTSK: 22-get-
   client-endpoints-client-fetch_broadcasted_servers-explanation: overview-1
   client-endpoints-client-fetch_broadcasted_servers-examples: examples-1
   client-endpoints-client-fetch_broadcasted_servers-errors: errors-1
-  h_01M9GHWW74BG78FBZJDV6QGB6F: 400---request-was-malformed-2
-  h_01M9GHWW74RSJQHMGYVZKBG0M8: 401---invalid-token-2
-  h_01M9GHWW744XNK081ZW4JQRPF0: 403---dedicated-server-is-not-enabled-for-this-tenant-2
-  h_01M9GHWW747GSR992ZES5S1JK3: 23-post-
+  h_01M9GRNPP0FW0DRNW39047Q9G0: 400---request-was-malformed-2
+  h_01M9GRNPP0TX8MB563VCN5M41P: 401---invalid-token-2
+  h_01M9GRNPP0D6ASZYGA58WYDGN2: 403---dedicated-server-is-not-enabled-for-this-tenant-2
+  h_01M9GRNPP0HH2WY58HYVZW55DH: 23-post-
   client-endpoints-client-fetch_server_info-explanation: overview-2
   client-endpoints-client-fetch_server_info-examples: examples-2
   client-endpoints-client-fetch_server_info-errors: errors-2
-  h_01M9GHWW748S4SDYAKASYBRWYN: 400---request-was-malformed-3
-  h_01M9GHWW74HJGNXXV3XQCF9FBG: 401---invalid-token-3
-  h_01M9GHWW74JG2GZR47XE0RXER9: 404---resources-not-found-1
-  h_01M9GHWW74R36GSRZ7AP96N6AE: 404---servers-not-found-2
-  h_01M9GHWW743A522F08030VKQZK: 404---tenant-specific-server-information-not-found-1
-  h_01M9GHWW74QS3NZKEMG3NDPCQC: 500---internal-server-error-1
-  h_01M9GHWW74MX1WJ3HKGZWTVNJH: 24-post-
+  h_01M9GRNPP043W0ZVHCZ2A3Y1RW: 400---request-was-malformed-3
+  h_01M9GRNPP1HER40PKA2C5GDTTY: 401---invalid-token-3
+  h_01M9GRNPP1AR4JH5XAV6WBKP6M: 404---resources-not-found-1
+  h_01M9GRNPP187RG0T5PE3144M2A: 404---servers-not-found-2
+  h_01M9GRNPP1G3FS0WXRE08RHSC4: 404---tenant-specific-server-information-not-found-1
+  h_01M9GRNPP1RHP1XQ8JGEVHF6H6: 500---internal-server-error-1
+  h_01M9GRNPP1TEDH7BYRBTN8HEYC: 24-post-
   client-endpoints-client-join_server-explanation: overview-3
-  h_01M9GHWW744B12VS1KFWDA6YY0: details
+  h_01M9GRNPP1XF2974MZY89E63FK: details
   client-endpoints-client-join_server-examples: examples-3
   client-endpoints-client-join_server-errors: errors-3
-  h_01M9GHWW75R3DGXJW0A719N647: 400---unable-to-decrypt-the-password-1
-  h_01M9GHWW751S0FTN5XQ9TD081E: 400---server-is-disabled-enable-server-before-use-1
-  h_01M9GHWW759MSQ2RKHSAB4DMCD: 400---request-was-malformed-4
-  h_01M9GHWW75GNV174FEPWASFZV9: 401---invalid-token-4
-  h_01M9GHWW753MXGCPBVQVDRXGJ4: 403---missing-or-incorrect-password-1
-  h_01M9GHWW75PBCVC6N5MW5S6Z07: 404---servers-not-found-3
-  h_01M9GHWW75QVDKJFEXQ9512AW9: 404---tenant-specific-server-information-not-found-2
-  h_01M9GHWW757Q8EFQPY5T1WT09F: 404---server-hosting-information-not-found-server-may-not-be-online-1
-  h_01M9GHWW755DFB5JG85J6D0N8H: 3-server-endpoints
-  h_01M9GHWW75KFTB5JZV8H5R8SWA: 38-get-
-  h_01M9GHWW751G34JE8JARAHZRFB: 39-get-
-  h_01M9GHWW75HEG6K73CQ8Y4JY8G: dedicated-server-api-endpoint-flow
-  h_01M9GHWW758CXB4GN9JPS8A25V: 31-post-
+  h_01M9GRNPP1DTP8GZFA27FQTR4Y: 400---unable-to-decrypt-the-password-1
+  h_01M9GRNPP15WPX09EAFCHTS6VW: 400---server-is-disabled-enable-server-before-use-1
+  h_01M9GRNPP1G6T136PB808ADR37: 400---request-was-malformed-4
+  h_01M9GRNPP2MZ2WZ0EBMXJW9AV0: 401---invalid-token-4
+  h_01M9GRNPP20HHSR6JMNTEWYA8P: 403---missing-or-incorrect-password-1
+  h_01M9GRNPP2D43TRG3MW1ZKJ1MM: 404---servers-not-found-3
+  h_01M9GRNPP26G5V6K8R40ZQDYXM: 404---tenant-specific-server-information-not-found-2
+  h_01M9GRNPP2CQ2P67JK89WQBKQ0: 404---server-hosting-information-not-found-server-may-not-be-online-1
+  h_01M9GRNPP2V7QHZANEB9SJTHJE: 3-server-endpoints
+  h_01M9GRNPP2VJQD3QFE81KF7FN2: 38-get-
+  h_01M9GRNPP2HX6XRAD3R8MKD7CB: 39-get-
+  h_01M9GRNPP2SYAS1MF62MC7BSJN: dedicated-server-api-endpoint-flow
+  h_01M9GRNPP2QTT47G07C6C2YXCJ: 31-post-
   server-endpoints-server-dehost-explanation: overview-4
   server-endpoints-server-dehost-examples: examples-4
   server-endpoints-server-dehost-errors: errors-4
-  h_01M9GHWW75ERMEPW65DK4G307Z: 400---request-was-malformed-5
-  h_01M9GHWW75RQF0RA7ES7GXKJFC: 401---invalid-token-5
-  h_01M9GHWW759C53JFCK9MZWACQG: 404---servers-not-found-4
-  h_01M9GHWW76ZP6399C11ZXD6JDT: 32-get-
+  h_01M9GRNPP28G792DGE1JRJ7Q6G: 400---request-was-malformed-5
+  h_01M9GRNPP2C3B4C3T96C3XKWXP: 401---invalid-token-5
+  h_01M9GRNPP334PDXWG59AVM84DH: 404---servers-not-found-4
+  h_01M9GRNPP3AGYCXXPZEXJ03KQP: 32-get-
   server-endpoints-server-fetch_joiner_info-explanation: overview-5
-  h_01M9GHWW769GS3DW8BGY70XDKX: details-1
+  h_01M9GRNPP3Y28154T65ZHR665K: details-1
   server-endpoints-server-fetch_joiner_info-examples: examples-5
   server-endpoints-server-fetch_joiner_info-errors: errors-5
-  h_01M9GHWW76ZXNTV8WP6N58AM4V: 400---request-was-malformed-6
-  h_01M9GHWW76JHA8YN0958K5GMPG: 401---invalid-token-6
-  h_01M9GHWW76KV3JS7QZ28A9NKW8: 404---server-hosting-information-not-found-server-may-not-be-online-2
-  h_01M9GHWW7686G6Y9ET7A40Z8VK: 33-get-
+  h_01M9GRNPP37BCG2RRX0MK7R8P4: 400---request-was-malformed-6
+  h_01M9GRNPP3NA7R402YD0XRQSZT: 401---invalid-token-6
+  h_01M9GRNPP3JB9CRSVEPBYJG7AS: 404---server-hosting-information-not-found-server-may-not-be-online-2
+  h_01M9GRNPP3A4CTWAAS71023A25: 33-get-
   server-endpoints-server-fetch_token-explanation: overview-6
   server-endpoints-server-fetch_token-examples: examples-6
   server-endpoints-server-fetch_token-errors: errors-6
-  h_01M9GHWW76CCTHX4QDVW3EEGB4: 400---request-was-malformed-7
-  h_01M9GHWW76T1712EM11S91VPHV: 401---invalid-token-7
-  h_01M9GHWW76MEKD6AA0X5JWV4ER: 403---dedicated-server-is-not-enabled-for-this-tenant-3
-  h_01M9GHWW76F2D8RQ8C5V3Q73EB: 403---server-is-not-available-in-your-tenant-2
-  h_01M9GHWW76ERDBE39AAPK9482C: 404---servers-not-found-5
-  h_01M9GHWW76EZTMMWERW7SA55AB: 34-post-
+  h_01M9GRNPP3GT45A1V3K47MJZ81: 400---request-was-malformed-7
+  h_01M9GRNPP3CK57WBEQ4NRNR0KW: 401---invalid-token-7
+  h_01M9GRNPP3JY2JZ0DHFS0D66CB: 403---dedicated-server-is-not-enabled-for-this-tenant-3
+  h_01M9GRNPP3PERBR37EBNTX0ZNR: 403---server-is-not-available-in-your-tenant-2
+  h_01M9GRNPP49GTNPGR7EG0BVCMP: 404---servers-not-found-5
+  h_01M9GRNPP4E07EGWYJYCD9CAE2: 34-post-
   server-endpoints-server-host-explanation: overview-7
   server-endpoints-server-host-examples: examples-7
   server-endpoints-server-host-errors: errors-7
-  h_01M9GHWW768CDS6CQ0BQ4ATTV2: 400---unsupported-transport-type-1
-  h_01M9GHWW76YX8QGBTR42P64HWK: 400---ip-address-information-incomplete-1
-  h_01M9GHWW76YAC5M9MVRS0BX0M5: 400---request-was-malformed-8
-  h_01M9GHWW77YHV826WDQ0X6KZ6G: 401---invalid-token-8
-  h_01M9GHWW77XK3B1EYH8S7ZSG56: 404---servers-not-found-6
-  h_01M9GHWW77J4047W0DG56M7JVA: 35-post-
+  h_01M9GRNPP4DHPHP9KH6BY0GKG8: 400---unsupported-transport-type-1
+  h_01M9GRNPP4QZKD8JR89394XMXW: 400---ip-address-information-incomplete-1
+  h_01M9GRNPP41FWEDGK7R60NKK55: 400---request-was-malformed-8
+  h_01M9GRNPP43ZQ7WNGW64Y9571Q: 401---invalid-token-8
+  h_01M9GRNPP4779A0F4M6GRY03SS: 404---servers-not-found-6
+  h_01M9GRNPP4RWNYJ10XJR3Y4QPP: 35-post-
   server-endpoints-server-refresh_token-explanation: overview-8
   server-endpoints-server-refresh_token-examples: examples-8
   server-endpoints-server-refresh_token-errors: errors-8
-  h_01M9GHWW771D5D9YD8E4TWDDR5: 400---request-was-malformed-9
-  h_01M9GHWW77X52VK1GZVA6JPK6J: 401---invalid-token-9
-  h_01M9GHWW77AVM3N3HHNHAP7QKZ: 36-post-
+  h_01M9GRNPP4PQEPNHKJ5N6W0HRY: 400---request-was-malformed-9
+  h_01M9GRNPP4QDP6F7TVBS63S37B: 401---invalid-token-9
+  h_01M9GRNPP4GERW0WGZ8YX9QGTK: 36-post-
   server-endpoints-server-register-explanation: overview-9
   server-endpoints-server-register-examples: examples-9
   server-endpoints-server-register-errors: errors-9
-  h_01M9GHWW7793W2RTH7HYKYMJKG: 400---request-was-malformed-10
-  h_01M9GHWW77RZBV1MF0WMYE9S7D: 401---invalid-token-10
-  h_01M9GHWW77FFH0DJ3TPM74SC1R: 403---dedicated-server-is-not-enabled-for-this-tenant-4
-  h_01M9GHWW773ZM17DNHPYAKZDPW: 37-post-
+  h_01M9GRNPP5TQDEH0ZGR131ART2: 400---request-was-malformed-10
+  h_01M9GRNPP5E2NV1160G9NV85GF: 401---invalid-token-10
+  h_01M9GRNPP5MJVQ5SRZHHEG07DY: 403---dedicated-server-is-not-enabled-for-this-tenant-4
+  h_01M9GRNPP5N6JPHN6Z05Q9RGP0: 37-post-
   server-endpoints-server-update-explanation: overview-10
   server-endpoints-server-update-examples: examples-10
   server-endpoints-server-update-errors: errors-10
-  h_01M9GHWW77CHDCFE7EK9YRSZPA: 400---request-was-malformed-11
-  h_01M9GHWW77JB8F8WKX4S3QKDG4: 401---invalid-token-11
-  h_01M9GHWW77F8ME7RA6EPW5PV7Q: 404---servers-not-found-7
-  h_01M9GHWW7752A7A9QZQ5TAVS19: 4-tooling-endpoints
-  h_01M9GHWW78Q96S5GSE7GDDTCFV: 410-post-
-  h_01M9GHWW78DHJCX5456TK3PT5E: 41-post-
+  h_01M9GRNPP5P2CX603KSFXZCPDB: 400---request-was-malformed-11
+  h_01M9GRNPP57270CK6KKBQ16YV3: 401---invalid-token-11
+  h_01M9GRNPP5A8N6D3R38Y3QKXZG: 404---servers-not-found-7
+  h_01M9GRNPP55AFR650CH3QMTTXQ: 4-tooling-endpoints
+  h_01M9GRNPP59DKRQF9YAYBDJAT8: 410-post-
+  h_01M9GRNPP5B1AVVEXZ94WY0PNZ: 41-post-
   tooling-endpoints-tooling-accept_server_invite-explanation: overview-11
   tooling-endpoints-tooling-accept_server_invite-examples: examples-11
   tooling-endpoints-tooling-accept_server_invite-errors: errors-11
-  h_01M9GHWW78RT3FP1ZANEPE9B67: 400---invalid-tenantid-entered-1
-  h_01M9GHWW788006F089B51D0HJD: 400---request-was-malformed-12
-  h_01M9GHWW78NMR2FAN9CCJN3ZPP: 400---cross-tenant-is-not-enabled-for-this-server-1
-  h_01M9GHWW78S9VZCXYYDE063KZ1: 400---cross-tenant-is-not-enabled-for-this-tenant-1
-  h_01M9GHWW78519RV0KKMZ1QCWRZ: 401---invalid-token-12
-  h_01M9GHWW789TM8AXMHSJ54A8P1: 403---must-be-server-owner-to-perform-request-1
-  h_01M9GHWW78KYKNSTA9PBQ68GG0: 403---requires-admin-level-permissions-1
-  h_01M9GHWW78C0TBGV5NGYS3CRBX: 403---insufficient-partner-permissions-1
-  h_01M9GHWW787C1MHB1DAC0HYJ2X: 404---server-invite-not-found-1
-  h_01M9GHWW78WNEDXK2QPZ4E9A4X: 404---servers-not-found-8
-  h_01M9GHWW78VHE5W55TY3G3C5BG: 42-post-
+  h_01M9GRNPP6RCT9BXVQFHDZ191A: 400---invalid-tenantid-entered-1
+  h_01M9GRNPP6AX0WGC7FHKXSKTJA: 400---request-was-malformed-12
+  h_01M9GRNPP6SCNV0D0AJJ2Q37A6: 400---cross-tenant-is-not-enabled-for-this-server-1
+  h_01M9GRNPP6C17JTF338GRF99HH: 400---cross-tenant-is-not-enabled-for-this-tenant-1
+  h_01M9GRNPP62PWPF7XH67DK0CCG: 401---invalid-token-12
+  h_01M9GRNPP6E5F5ZQFQFPY9RQJ1: 403---must-be-server-owner-to-perform-request-1
+  h_01M9GRNPP6SB2ER15SMPJV7JK0: 403---requires-admin-level-permissions-1
+  h_01M9GRNPP6P8QN3BN38V04K5MG: 403---insufficient-partner-permissions-1
+  h_01M9GRNPP65ET3ZR7N7C9ZSHF6: 404---server-invite-not-found-1
+  h_01M9GRNPP6A86P6T9J029VSKQN: 404---servers-not-found-8
+  h_01M9GRNPP6XKD1G09K9820FSQ2: 42-post-
   tooling-endpoints-tooling-create_server_invite-explanation: overview-12
   tooling-endpoints-tooling-create_server_invite-examples: examples-12
   tooling-endpoints-tooling-create_server_invite-errors: errors-12
-  h_01M9GHWW78RKK346QGWH2Y8TXH: 400---invalid-tenantid-entered-2
-  h_01M9GHWW7842EP8798F6AY459Y: 400---request-was-malformed-13
-  h_01M9GHWW786ADHM5T58GBEHPPW: 400---cross-tenant-is-not-enabled-for-this-tenant-2
-  h_01M9GHWW78KC79R8MRFRV3VGMY: 401---invalid-token-13
-  h_01M9GHWW7807P8E89D2TG7Y3HS: 403---requires-admin-level-permissions-2
-  h_01M9GHWW79GC946BEXJGF6EW1K: 403---insufficient-partner-permissions-2
-  h_01M9GHWW794EZJ7S1165KA1E0R: 404---servers-not-found-9
-  h_01M9GHWW7931GH1P4V77F42A90: 409---invite-already-sent-1
-  h_01M9GHWW79V0DPFEHT01P6A3RH: 43-post-
+  h_01M9GRNPP614E3FPP6NWJ1XV8F: 400---invalid-tenantid-entered-2
+  h_01M9GRNPP68V8RRPD55Q29BVXH: 400---request-was-malformed-13
+  h_01M9GRNPP62MY2835WAGWXMV6V: 400---cross-tenant-is-not-enabled-for-this-tenant-2
+  h_01M9GRNPP7Y66HTSRR1R4QEERT: 401---invalid-token-13
+  h_01M9GRNPP7CRRG17EP76J95PEM: 403---requires-admin-level-permissions-2
+  h_01M9GRNPP7W6P8VGE0H3GXFBYE: 403---insufficient-partner-permissions-2
+  h_01M9GRNPP7C77Z9ZCGRVV4324K: 404---servers-not-found-9
+  h_01M9GRNPP705SZB0MYQQGNXW8F: 409---invite-already-sent-1
+  h_01M9GRNPP7T160J13YHB1WMN61: 43-post-
   tooling-endpoints-tooling-delete_server_registration-explanation: overview-13
   tooling-endpoints-tooling-delete_server_registration-examples: examples-13
   tooling-endpoints-tooling-delete_server_registration-errors: errors-13
-  h_01M9GHWW7920EEDG8NQ12C6AVK: 400---invalid-tenantid-entered-3
-  h_01M9GHWW79NB7RKR7J85S24EAJ: 400---request-was-malformed-14
-  h_01M9GHWW79NVRKMQE9XT9N3CH2: 401---invalid-token-14
-  h_01M9GHWW79RVZEMGP98YFGSKC2: 403---requires-admin-level-permissions-3
-  h_01M9GHWW798JZY174VG6JWPQDA: 500---internal-server-error-2
-  h_01M9GHWW79RB4DBE64QFCAHXR9: 44-post-
+  h_01M9GRNPP7ZAS6QPK3FS5N57KS: 400---invalid-tenantid-entered-3
+  h_01M9GRNPP7YEBBPVSX8WWV8D6V: 400---request-was-malformed-14
+  h_01M9GRNPP7QMDKPMC4QX16TGMJ: 401---invalid-token-14
+  h_01M9GRNPP73T8NQZE0EVHH5QF3: 403---requires-admin-level-permissions-3
+  h_01M9GRNPP7B1ET5AWKX15ZVMH1: 500---internal-server-error-2
+  h_01M9GRNPP7CZGFP61E9P9T2J53: 44-post-
   tooling-endpoints-tooling-edit_server_info-explanation: overview-14
   tooling-endpoints-tooling-edit_server_info-examples: examples-14
   tooling-endpoints-tooling-edit_server_info-errors: errors-14
-  h_01M9GHWW794GDXF33HFMR8AABT: 400---unable-to-decrypt-the-password-2
-  h_01M9GHWW79J2DKXYKA63AVKKVF: 400---invalid-tenantid-entered-4
-  h_01M9GHWW793MJCJV010FYP8APC: 400---request-was-malformed-15
-  h_01M9GHWW791R5NG866Z5FM3EEF: 401---invalid-token-15
-  h_01M9GHWW79RYS2RS66PKX5Q72Z: 403---requires-admin-level-permissions-4
-  h_01M9GHWW790FTCRRQSFKK2ASWS: 403---insufficient-partner-permissions-3
-  h_01M9GHWW7ARPAKMZKF3RAHEHMV: 404---servers-not-found-10
-  h_01M9GHWW7AZG11RS9DTP77XNPG: 404---tenant-specific-server-information-not-found-3
-  h_01M9GHWW7A8M6CYP5Y7MTY71V6: 45-post-
+  h_01M9GRNPP8WDRW6DDEE29J7FBH: 400---unable-to-decrypt-the-password-2
+  h_01M9GRNPP8E5BPTWB1HT9BKD52: 400---invalid-tenantid-entered-4
+  h_01M9GRNPP8DRQGENBXMN6PP6WC: 400---request-was-malformed-15
+  h_01M9GRNPP8DZVZ5KRY3J0NVH80: 401---invalid-token-15
+  h_01M9GRNPP8Z3JPB5HF8QN72AWF: 403---requires-admin-level-permissions-4
+  h_01M9GRNPP8JX3PMPZ3D2TNHXBH: 403---insufficient-partner-permissions-3
+  h_01M9GRNPP8HD6FQWVR6FP264X6: 404---servers-not-found-10
+  h_01M9GRNPP8CXQDVCD7WJYNSVXT: 404---tenant-specific-server-information-not-found-3
+  h_01M9GRNPP81GG765WXBXT9RY38: 45-post-
   tooling-endpoints-tooling-edit_tenant_settings-explanation: overview-15
   tooling-endpoints-tooling-edit_tenant_settings-examples: examples-15
   tooling-endpoints-tooling-edit_tenant_settings-errors: errors-15
-  h_01M9GHWW7AXPCQV3GNB8JPQ0MP: 400---invalid-tenantid-entered-5
-  h_01M9GHWW7AMGBTXN8VPMTEAWWZ: 400---request-was-malformed-16
-  h_01M9GHWW7AEF21WZFCADYZZ9ZJ: 401---invalid-token-16
-  h_01M9GHWW7AHMD1TDHDMMYYQXM2: 403---requires-admin-level-permissions-5
-  h_01M9GHWW7A6QZA016H5EBAVMYE: 403---insufficient-partner-permissions-4
-  h_01M9GHWW7AW8863C6SAN8JWMZH: 46-get-
+  h_01M9GRNPP94AT1BATBJX5P1F9V: 400---invalid-tenantid-entered-5
+  h_01M9GRNPP90E563QVKTVBBEYNC: 400---request-was-malformed-16
+  h_01M9GRNPP9DY4BT5YK55PGZDX6: 401---invalid-token-16
+  h_01M9GRNPP9YFCK4096NKNCCCHC: 403---requires-admin-level-permissions-5
+  h_01M9GRNPP9NJNZBJD4X3HMFV4S: 403---insufficient-partner-permissions-4
+  h_01M9GRNPP97A8KPFPHNA8B6RPP: 46-get-
   tooling-endpoints-tooling-fetch_all_server_ids-explanation: overview-16
   tooling-endpoints-tooling-fetch_all_server_ids-examples: examples-16
   tooling-endpoints-tooling-fetch_all_server_ids-errors: errors-16
-  h_01M9GHWW7A31V9T9PZ6510CA59: 400---request-was-malformed-17
-  h_01M9GHWW7AS00WFX9FZZQ1759G: 401---invalid-token-17
-  h_01M9GHWW7A7HVNK1K603RGQRYJ: 403---requires-admin-level-permissions-6
-  h_01M9GHWW7AH162S41ZDKWTDQK4: 47-post-
+  h_01M9GRNPP94VPQE7A3EXA4GV50: 400---request-was-malformed-17
+  h_01M9GRNPP9PX3HGFKH74EWQE0A: 401---invalid-token-17
+  h_01M9GRNPP99279GCMGKPKVCX0C: 403---requires-admin-level-permissions-6
+  h_01M9GRNPP9T5CQNC1B879ZYV4R: 47-post-
   tooling-endpoints-tooling-fetch_server_info-explanation: overview-17
   tooling-endpoints-tooling-fetch_server_info-examples: examples-17
   tooling-endpoints-tooling-fetch_server_info-errors: errors-17
-  h_01M9GHWW7BD5VMQ6CV74JDJGX3: 400---invalid-tenantid-entered-6
-  h_01M9GHWW7B8D80EZZZZT4TVN1S: 400---request-was-malformed-18
-  h_01M9GHWW7BEBESA0DT5X19ZMWT: 401---invalid-token-18
-  h_01M9GHWW7B0PFSC27P3A9H46Z1: 403---requires-admin-level-permissions-7
-  h_01M9GHWW7BHXDZYVJ4H6QMCKXJ: 403---insufficient-partner-permissions-5
-  h_01M9GHWW7BGK8JA19ERM052MTP: 403---must-be-server-owner-to-perform-request-2
-  h_01M9GHWW7B2FMHRA7NJ1PJSX3F: 404---resources-not-found-2
-  h_01M9GHWW7B364B8N7Q5CN368BA: 404---servers-not-found-11
-  h_01M9GHWW7B1G13FM4EFMCH5Z54: 404---tenant-specific-server-information-not-found-4
-  h_01M9GHWW7BQA9APJBMMY2CGA20: 48-get-
+  h_01M9GRNPPAXAGGXVPFAT7HXF1M: 400---invalid-tenantid-entered-6
+  h_01M9GRNPPAPF0N7AQEDH8EDTWB: 400---request-was-malformed-18
+  h_01M9GRNPPAQG50CA2J9J2BX8AQ: 401---invalid-token-18
+  h_01M9GRNPPA90R6H49Q5BE5NZ5C: 403---requires-admin-level-permissions-7
+  h_01M9GRNPPAJ1KF53SVQW7Q6T1B: 403---insufficient-partner-permissions-5
+  h_01M9GRNPPAY17QRVNHS2PBZPA2: 403---must-be-server-owner-to-perform-request-2
+  h_01M9GRNPPA0YATTNZQFBB0BTB0: 404---resources-not-found-2
+  h_01M9GRNPPA5805E488T1F91KK2: 404---servers-not-found-11
+  h_01M9GRNPPAC2Y7TAKCCDRT8MYA: 404---tenant-specific-server-information-not-found-4
+  h_01M9GRNPPA1E6NACW7YHHE1XAB: 48-get-
   tooling-endpoints-tooling-fetch_tenant_settings-explanation: overview-18
   tooling-endpoints-tooling-fetch_tenant_settings-examples: examples-18
   tooling-endpoints-tooling-fetch_tenant_settings-errors: errors-18
-  h_01M9GHWW7BG3QEWA3F9ZPHHZJY: 400---invalid-tenantid-entered-7
-  h_01M9GHWW7BXHGRMB7MPE1E7PQN: 400---request-was-malformed-19
-  h_01M9GHWW7BDPQNCQHSS68N2KXH: 401---invalid-token-19
-  h_01M9GHWW7B931M4A9SXVDQK3H0: 403---requires-admin-level-permissions-8
-  h_01M9GHWW7BPYCXKDP7XQXDNA91: 403---insufficient-partner-permissions-6
-  h_01M9GHWW7CJCZHWKZGT39TKCV7: 49-post-
+  h_01M9GRNPPB9X1HW24CT0AZZ9E5: 400---invalid-tenantid-entered-7
+  h_01M9GRNPPB20SAJSTTVK4P4TF2: 400---request-was-malformed-19
+  h_01M9GRNPPBYXC423JJPXB77GS5: 401---invalid-token-19
+  h_01M9GRNPPB115MGFESNFB3FQHZ: 403---requires-admin-level-permissions-8
+  h_01M9GRNPPBQQWKD51MV1PEMZ5C: 403---insufficient-partner-permissions-6
+  h_01M9GRNPPB94AFYJCXCD80YYST: 49-post-
   tooling-endpoints-tooling-remove_server_connection-explanation: overview-19
   tooling-endpoints-tooling-remove_server_connection-examples: examples-19
   tooling-endpoints-tooling-remove_server_connection-errors: errors-19
-  h_01M9GHWW7CDDWNG839JVGQWAB9: 400---invalid-tenantid-entered-8
-  h_01M9GHWW7CRQXRDMWNRJMNCTNC: 400---request-was-malformed-20
-  h_01M9GHWW7C99S09FNJTKAKJBA1: 401---invalid-token-20
-  h_01M9GHWW7C6XC4GQVBEM7VZ7YS: 403---requires-admin-level-permissions-9
-  h_01M9GHWW7C18RG776SFW2PR0W2: 404---resources-not-found-3
-  h_01M9GHWW7CDHY0ND6HMAE0FNPJ: 404---servers-not-found-12
-  h_01M9GHWW7CVV167ET0MRNJ8R4V: 404---tenant-specific-server-information-not-found-5
-  h_01M9GHWW7CTV5K9ZDRQBQVQ4B7: 5-miscellaneous-endpoints
-  h_01M9GHWW7CTKPRGP8H51JZ6R0P: 51-get-
+  h_01M9GRNPPBN1SFKV4Z9B5P8R3P: 400---invalid-tenantid-entered-8
+  h_01M9GRNPPBTCAZJCR1NAFM99Y8: 400---request-was-malformed-20
+  h_01M9GRNPPB79HWRWDY5R2X867E: 401---invalid-token-20
+  h_01M9GRNPPB6ARSYB4BJ73HYEME: 403---requires-admin-level-permissions-9
+  h_01M9GRNPPB472DVQ2FVJKX9Z93: 404---resources-not-found-3
+  h_01M9GRNPPBQWBCATN1NN95T1ZK: 404---servers-not-found-12
+  h_01M9GRNPPB369B4ZGNVK4PKEGG: 404---tenant-specific-server-information-not-found-5
+  h_01M9GRNPPBSW84QQWZQDQ9W2ND: 5-miscellaneous-endpoints
+  h_01M9GRNPPBM78D34M0SASJNCA3: 51-get-
   miscellaneous-endpoints-public_keys-encryption-explanation: overview-20
   miscellaneous-endpoints-public_keys-encryption-examples: examples-20
   miscellaneous-endpoints-public_keys-encryption-errors: errors-20
-  h_01M9GHWW7CMDXD5PXQWYMZKZX8: 52-get-
+  h_01M9GRNPPC7QDZ1STHJZ6TFNDH: 52-get-
   miscellaneous-endpoints-public_keys-signing-explanation: overview-21
   miscellaneous-endpoints-public_keys-signing-examples: examples-21
   miscellaneous-endpoints-public_keys-signing-errors: errors-21
 ---
+
+> **Note: Advanced support for the Minecraft Education Dedicated Server API (MESS) from our support team is limited, particularly for custom scripts, automation, and complex server configurations.**
 
 Reference documentation for the Minecraft Education Dedicated Server API (MESS), including client, server, tooling, and public key endpoints. This documentation is intended for advanced users for use in scripting, automated setup of dedicated servers, or other complex setups.
 
